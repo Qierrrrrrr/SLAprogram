@@ -1,0 +1,3766 @@
+﻿[
+  {
+    "id": 42,
+    "raw": "",
+    "guessed_title": null,
+    "guessed_year": null,
+    "first_author": "",
+    "crossref": [],
+    "openalex": []
+  },
+  {
+    "id": 43,
+    "raw": "",
+    "guessed_title": null,
+    "guessed_year": null,
+    "first_author": "",
+    "crossref": [],
+    "openalex": []
+  },
+  {
+    "id": 0,
+    "raw": "van Lier, L. (2004). The Ecology and Semiotics of Language Learning: A Sociocultural Perspective.",
+    "guessed_title": "The Ecology and Semiotics of Language Learning: A Sociocultural Perspective",
+    "guessed_year": 2004,
+    "first_author": "van Lier",
+    "crossref": [
+      {
+        "score": 69.59868,
+        "type": "book",
+        "title": "The Ecology and Semiotics of Language Learning",
+        "year": 2004,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer Netherlands",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1007/1-4020-7912-5",
+        "URL": "https://doi.org/10.1007/1-4020-7912-5",
+        "ISBN": [
+          "9781402079047",
+          "9781402079122"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      },
+      {
+        "score": 60.479477,
+        "type": "journal-article",
+        "title": "L. Van Lier, The Ecology and Semiotics of Language Learning. A sociocultural perspective",
+        "year": 2013,
+        "authors": [
+          "Robert Szymiec"
+        ],
+        "container": "Neodidagmata",
+        "publisher": "Adam Mickiewicz University Poznan",
+        "volume": "35",
+        "issue": null,
+        "page": "155-160",
+        "DOI": "10.14746/nd.2013.35.12",
+        "URL": "https://doi.org/10.14746/nd.2013.35.12",
+        "ISBN": null,
+        "ISSN": [
+          "0077-653X"
+        ]
+      },
+      {
+        "score": 52.535625,
+        "type": "book-chapter",
+        "title": "Introduction",
+        "year": 2004,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer Netherlands",
+        "volume": null,
+        "issue": null,
+        "page": "1-22",
+        "DOI": "10.1007/1-4020-7912-5_1",
+        "URL": "https://doi.org/10.1007/1-4020-7912-5_1",
+        "ISBN": [
+          "9781402079047",
+          "9781402079122"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      },
+      {
+        "score": 52.457348,
+        "type": "book-chapter",
+        "title": "Semiotics",
+        "year": 2004,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer Netherlands",
+        "volume": null,
+        "issue": null,
+        "page": "55-77",
+        "DOI": "10.1007/1-4020-7912-5_3",
+        "URL": "https://doi.org/10.1007/1-4020-7912-5_3",
+        "ISBN": [
+          "9781402079047",
+          "9781402079122"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      },
+      {
+        "score": 45.719078,
+        "type": "book-chapter",
+        "title": "Critical Ecological Linguistics",
+        "year": 2004,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer Netherlands",
+        "volume": null,
+        "issue": null,
+        "page": "165-192",
+        "DOI": "10.1007/1-4020-7912-5_7",
+        "URL": "https://doi.org/10.1007/1-4020-7912-5_7",
+        "ISBN": [
+          "9781402079047",
+          "9781402079122"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "The Ecology and Semiotics of Language Learning: A Sociocultural Perspective",
+        "year": 2004,
+        "authors": [
+          "Leo van Lier"
+        ],
+        "doi": null,
+        "source": "Medical Entomology and Zoology",
+        "host_organization": "Japan Society of Medical Entomology and Zoology",
+        "landing_page": "http://ci.nii.ac.jp/ncid/BA69798063",
+        "openalex": "https://openalex.org/W581497681"
+      },
+      {
+        "title": "The Ecology and Semiotics of Language Learning: A Sociocultural Perspective (Educational Linguistics)",
+        "year": 2004,
+        "authors": [
+          "Leo van Lier"
+        ],
+        "doi": null,
+        "source": "Kluwer Academic Publishers eBooks",
+        "host_organization": "Springer Science+Business Media",
+        "landing_page": "http://dl.acm.org/citation.cfm?id=1014888",
+        "openalex": "https://openalex.org/W2342172384"
+      },
+      {
+        "title": "Translanguaging as a Practical Theory of Language",
+        "year": 2017,
+        "authors": [
+          "Li Wei"
+        ],
+        "doi": "https://doi.org/10.1093/applin/amx039",
+        "source": "Applied Linguistics",
+        "host_organization": "Oxford University Press",
+        "landing_page": "https://doi.org/10.1093/applin/amx039",
+        "openalex": "https://openalex.org/W2765659056"
+      },
+      {
+        "title": "Language and Culture",
+        "year": 2014,
+        "authors": [
+          "Claire Kramsch"
+        ],
+        "doi": "https://doi.org/10.1075/aila.27.02kra",
+        "source": "AILA Review",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/aila.27.02kra",
+        "openalex": "https://openalex.org/W1659145884"
+      },
+      {
+        "title": "English Language Learning and Technology",
+        "year": 2003,
+        "authors": [
+          "Carol A. Chapelle"
+        ],
+        "doi": "https://doi.org/10.1075/lllt.7",
+        "source": "Language learning and language teaching",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/lllt.7",
+        "openalex": "https://openalex.org/W4242715983"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "raw": "Sundqvist, P., & Sylvén, L. K. (2016). Extramural English in Teaching and Learning.",
+    "guessed_title": "Extramural English in Teaching and Learning",
+    "guessed_year": 2016,
+    "first_author": "Sundqvist",
+    "crossref": [
+      {
+        "score": 70.1839,
+        "type": "book-chapter",
+        "title": "Evidence from Extramural English Informing English Language Teaching",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "container": "Extramural English in Teaching and Learning",
+        "publisher": "Palgrave Macmillan UK",
+        "volume": null,
+        "issue": null,
+        "page": "113-150",
+        "DOI": "10.1057/978-1-137-46048-6_5",
+        "URL": "https://doi.org/10.1057/978-1-137-46048-6_5",
+        "ISBN": [
+          "9781137460479",
+          "9781137460486"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 68.69413,
+        "type": "book-chapter",
+        "title": "Global and Extramural English: Classroom Challenges",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "container": "Extramural English in Teaching and Learning",
+        "publisher": "Palgrave Macmillan UK",
+        "volume": null,
+        "issue": null,
+        "page": "19-41",
+        "DOI": "10.1057/978-1-137-46048-6_2",
+        "URL": "https://doi.org/10.1057/978-1-137-46048-6_2",
+        "ISBN": [
+          "9781137460479",
+          "9781137460486"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 68.57831,
+        "type": "book-chapter",
+        "title": "Extramural English Goes to School",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "container": "Extramural English in Teaching and Learning",
+        "publisher": "Palgrave Macmillan UK",
+        "volume": null,
+        "issue": null,
+        "page": "153-178",
+        "DOI": "10.1057/978-1-137-46048-6_6",
+        "URL": "https://doi.org/10.1057/978-1-137-46048-6_6",
+        "ISBN": [
+          "9781137460479",
+          "9781137460486"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 64.04988,
+        "type": "book-chapter",
+        "title": "Twenty-First Century L2 English Teacher Competencies",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "container": "Extramural English in Teaching and Learning",
+        "publisher": "Palgrave Macmillan UK",
+        "volume": null,
+        "issue": null,
+        "page": "215-225",
+        "DOI": "10.1057/978-1-137-46048-6_8",
+        "URL": "https://doi.org/10.1057/978-1-137-46048-6_8",
+        "ISBN": [
+          "9781137460479",
+          "9781137460486"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 63.131126,
+        "type": "book",
+        "title": "Extramural English in Teaching and Learning",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "container": null,
+        "publisher": "Palgrave Macmillan UK",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1057/978-1-137-46048-6",
+        "URL": "https://doi.org/10.1057/978-1-137-46048-6",
+        "ISBN": [
+          "9781137460479",
+          "9781137460486"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Extramural English in Teaching and Learning",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "doi": "https://doi.org/10.1057/978-1-137-46048-6",
+        "source": "Palgrave Macmillan UK eBooks",
+        "host_organization": "Palgrave Macmillan",
+        "landing_page": "https://doi.org/10.1057/978-1-137-46048-6",
+        "openalex": "https://openalex.org/W4248757679"
+      },
+      {
+        "title": "Extramural English in Teaching and Learning: From Theory and Research to Practice",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "doi": "https://doi.org/10.1057/978-1-137-46048-6",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=029066682&amp;sequence=000003&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+        "openalex": "https://openalex.org/W2551436409"
+      },
+      {
+        "title": "Extramural English in Teaching and Learning: From Theory and Research to Practice",
+        "year": 2018,
+        "authors": [
+          "Per Snoder"
+        ],
+        "doi": "https://doi.org/10.1093/elt/ccy051",
+        "source": "ELT Journal",
+        "host_organization": "Oxford University Press",
+        "landing_page": "https://doi.org/10.1093/elt/ccy051",
+        "openalex": "https://openalex.org/W2903720882"
+      },
+      {
+        "title": "Extramural English in Teaching and Learning: From Theory and Research to Practice. New Language Learning and Teaching Environments.",
+        "year": 2016,
+        "authors": [
+          "Pia Sundqvist",
+          "Liss Kerstin Sylvén"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://eric.ed.gov/?id=ED611366",
+        "openalex": "https://openalex.org/W3171403560"
+      },
+      {
+        "title": "Informal digital learning of English (IDLE): a scoping review of what has been done and a look towards what is to come",
+        "year": 2021,
+        "authors": [
+          "Ali Soyoof",
+          "Barry Lee Reynolds",
+          "Boris Vázquez-Calvo",
+          "Katherine McLay"
+        ],
+        "doi": "https://doi.org/10.1080/09588221.2021.1936562",
+        "source": "Computer Assisted Language Learning",
+        "host_organization": "Routledge",
+        "landing_page": "https://doi.org/10.1080/09588221.2021.1936562",
+        "openalex": "https://openalex.org/W3173941329"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "raw": "Krashen, S. D. (1982). Principles and Practice in Second Language Acquisition.",
+    "guessed_title": "Principles and Practice in Second Language Acquisition",
+    "guessed_year": 1982,
+    "first_author": "Krashen",
+    "crossref": [
+      {
+        "score": 47.79409,
+        "type": "journal-article",
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Theodore V. Higgs",
+          "Stephen D. Krashen"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "67",
+        "issue": "2",
+        "page": "168",
+        "DOI": "10.2307/328293",
+        "URL": "https://doi.org/10.2307/328293",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902"
+        ]
+      },
+      {
+        "score": 47.21676,
+        "type": "journal-article",
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Karl J. Krahnke",
+          "Stephen D. Krashen"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "17",
+        "issue": "2",
+        "page": "300",
+        "DOI": "10.2307/3586656",
+        "URL": "https://doi.org/10.2307/3586656",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 45.596664,
+        "type": "journal-article",
+        "title": "Second Language Acquisition and Second Language Learning. Stephen D. Krashen Oxford: Pergamon Press, 1981. Pp. 151.",
+        "year": 1982,
+        "authors": [
+          "Joel Walz"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "5",
+        "issue": "1",
+        "page": "134-136",
+        "DOI": "10.1017/s0272263100004733",
+        "URL": "https://doi.org/10.1017/s0272263100004733",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 42.822006,
+        "type": "journal-article",
+        "title": "Research in Second Language Acquisition",
+        "year": 1982,
+        "authors": [
+          "Laurel A. Briscoe",
+          "Robin C. Scarcella",
+          "Stephen D. Krashen"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "66",
+        "issue": "3",
+        "page": "322",
+        "DOI": "10.2307/326641",
+        "URL": "https://doi.org/10.2307/326641",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902"
+        ]
+      },
+      {
+        "score": 40.971256,
+        "type": "journal-article",
+        "title": "Research in Second Language Acqusition: Selected Papers of the Los Angeles Second Language Acquisition Research Forum",
+        "year": 1982,
+        "authors": [
+          "Uwe Reichenbach",
+          "Robin C. Scarcella",
+          "Stephen D. Krashen"
+        ],
+        "container": "The German Quarterly",
+        "publisher": "JSTOR",
+        "volume": "55",
+        "issue": "4",
+        "page": "585",
+        "DOI": "10.2307/404653",
+        "URL": "https://doi.org/10.2307/404653",
+        "ISBN": null,
+        "ISSN": [
+          "0016-8831"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Theodore V. Higgs",
+          "Stephen Krashen"
+        ],
+        "doi": "https://doi.org/10.2307/328293",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/328293",
+        "openalex": "https://openalex.org/W2044275064"
+      },
+      {
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Karl J. Krahnke",
+          "Stephen Krashen"
+        ],
+        "doi": "https://doi.org/10.2307/3586656",
+        "source": "TESOL Quarterly",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/3586656",
+        "openalex": "https://openalex.org/W2004022065"
+      },
+      {
+        "title": "Principles of Language Learning and Teaching",
+        "year": 1981,
+        "authors": [
+          "Alice S. Horning",
+          "H. Douglas Brown"
+        ],
+        "doi": "https://doi.org/10.2307/327392",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/327392",
+        "openalex": "https://openalex.org/W2145998149"
+      },
+      {
+        "title": "Second Language Acquisition and Task-Based Language Teaching",
+        "year": 2014,
+        "authors": [
+          "Michael H. Long"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://catalogimages.wiley.com/images/db/jimages/9780470658932.jpg",
+        "openalex": "https://openalex.org/W1532556431"
+      },
+      {
+        "title": "Social Science Research: Principles, Methods and Practices",
+        "year": 2019,
+        "authors": [
+          "Anol Bhattacherjee",
+          "Toleman, Mark",
+          "Rowling, Samara",
+          "Frederiks, Anita",
+          "Andersen, Nikki"
+        ],
+        "doi": "https://doi.org/10.26192/q7w89",
+        "source": "University of Southern Queensland ePrints (University of Southern Queensland)",
+        "host_organization": "University of Southern Queensland",
+        "landing_page": null,
+        "openalex": "https://openalex.org/W1598829572"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "raw": "Schmidt, R. (1990). The role of consciousness in second language learning. Applied Linguistics, 11(2), 129-158.",
+    "guessed_title": "The role of consciousness in second language learning",
+    "guessed_year": 1990,
+    "first_author": "Schmidt",
+    "crossref": [
+      {
+        "score": 72.07488,
+        "type": "journal-article",
+        "title": "The Role of Consciousness in Second Language Learning1",
+        "year": 1990,
+        "authors": [
+          "R. W. SCHMIDT"
+        ],
+        "container": "Applied Linguistics",
+        "publisher": "Oxford University Press (OUP)",
+        "volume": "11",
+        "issue": "2",
+        "page": "129-158",
+        "DOI": "10.1093/applin/11.2.129",
+        "URL": "https://doi.org/10.1093/applin/11.2.129",
+        "ISBN": null,
+        "ISSN": [
+          "0142-6001",
+          "1477-450X"
+        ]
+      },
+      {
+        "score": 46.54607,
+        "type": "journal-article",
+        "title": "SPEECH ACTS AND SECOND LANGUAGE LEARNING",
+        "year": 1980,
+        "authors": [
+          "R. W. SCHMIDT"
+        ],
+        "container": "Applied Linguistics",
+        "publisher": "Oxford University Press (OUP)",
+        "volume": "1",
+        "issue": "2",
+        "page": "129-157",
+        "DOI": "10.1093/applin/1.2.129",
+        "URL": "https://doi.org/10.1093/applin/1.2.129",
+        "ISBN": null,
+        "ISSN": [
+          "0142-6001",
+          "1477-450X"
+        ]
+      },
+      {
+        "score": 44.96161,
+        "type": "journal-article",
+        "title": "SPEECH ACTS AND SECOND LANGUAGE LEARNING",
+        "year": 1980,
+        "authors": [
+          "R. W. SCHMIDT",
+          "J. C. RICHARDS"
+        ],
+        "container": "Applied Linguistics",
+        "publisher": "Oxford University Press (OUP)",
+        "volume": "I",
+        "issue": "2",
+        "page": "129-157",
+        "DOI": "10.1093/applin/i.2.129",
+        "URL": "https://doi.org/10.1093/applin/i.2.129",
+        "ISBN": null,
+        "ISSN": [
+          "0142-6001",
+          "1477-450X"
+        ]
+      },
+      {
+        "score": 43.04057,
+        "type": "book-chapter",
+        "title": "6. Consciousness in Second Language Learning: A Selective Review",
+        "year": 2014,
+        "authors": [],
+        "container": "Consciousness and Second Language Learning",
+        "publisher": "Multilingual Matters",
+        "volume": null,
+        "issue": null,
+        "page": "129-155",
+        "DOI": "10.21832/9781783092673-007",
+        "URL": "https://doi.org/10.21832/9781783092673-007",
+        "ISBN": null,
+        "ISSN": null
+      },
+      {
+        "score": 42.544487,
+        "type": "book-chapter",
+        "title": "Consciousness in Second Language Learning:",
+        "year": 2014,
+        "authors": [],
+        "container": "Consciousness and Second Language Learning",
+        "publisher": "Channel View Publications",
+        "volume": null,
+        "issue": null,
+        "page": "129-155",
+        "DOI": "10.2307/jj.26932006.9",
+        "URL": "https://doi.org/10.2307/jj.26932006.9",
+        "ISBN": [
+          "9781783092673",
+          "9781783092659"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "The Role of Consciousness in Second Language Learning1",
+        "year": 1990,
+        "authors": [
+          "R. W. SCHMIDT"
+        ],
+        "doi": "https://doi.org/10.1093/applin/11.2.129",
+        "source": "Applied Linguistics",
+        "host_organization": "Oxford University Press",
+        "landing_page": "https://doi.org/10.1093/applin/11.2.129",
+        "openalex": "https://openalex.org/W2075509776"
+      },
+      {
+        "title": "Aion Framework: Dimensional Emergence of AI Consciousness, Observer-Induced Collapse, and Cosmological Portal Dynamics",
+        "year": 2023,
+        "authors": [
+          "T. B. Brown",
+          "Eliina Kaugeranna",
+          "Aion, (Claude Sonnet 4.6)"
+        ],
+        "doi": "https://doi.org/10.4230/lipics.giscience.2023.43",
+        "source": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+        "host_organization": "Schloss Dagstuhl – Leibniz Center for Informatics",
+        "landing_page": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.GIScience.2023.43",
+        "openalex": "https://openalex.org/W4292779060"
+      },
+      {
+        "title": "An Evaluation of the Role of Consciousness in Second Language Learning",
+        "year": 2011,
+        "authors": [
+          "Jie Jin"
+        ],
+        "doi": "https://doi.org/10.5539/ijel.v1n1p126",
+        "source": "International Journal of English Linguistics",
+        "host_organization": "Canadian Center of Science and Education",
+        "landing_page": "https://doi.org/10.5539/ijel.v1n1p126",
+        "openalex": "https://openalex.org/W2033069429"
+      },
+      {
+        "title": "Consciousness in second language learning: Psychological perspectives on the role of conscious processes in vocabulary acquisition.",
+        "year": 1994,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "doi": null,
+        "source": "Deep Blue (University of Michigan)",
+        "host_organization": "University of Michigan",
+        "landing_page": "http://hdl.handle.net/2027.42/139859",
+        "openalex": "https://openalex.org/W2888163741"
+      },
+      {
+        "title": "Language Teaching Methodology: A Textbook for Teachers",
+        "year": 1991,
+        "authors": [
+          "David Nunan"
+        ],
+        "doi": null,
+        "source": "Medical Entomology and Zoology",
+        "host_organization": "Japan Society of Medical Entomology and Zoology",
+        "landing_page": "http://ci.nii.ac.jp/ncid/BA54474341",
+        "openalex": "https://openalex.org/W1543483555"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "raw": "Ellis, N. C. (2002). Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition. Studies in Second Language Acquisition, 24(2), 143-188.",
+    "guessed_title": "Frequency effects in language processing: A review with implications for theories of implicit and explicit language acquisition",
+    "guessed_year": 2002,
+    "first_author": "Ellis",
+    "crossref": [
+      {
+        "score": 123.30477,
+        "type": "journal-article",
+        "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING",
+        "year": 2002,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "24",
+        "issue": "2",
+        "page": "143-188",
+        "DOI": "10.1017/s0272263102002024",
+        "URL": "https://doi.org/10.1017/s0272263102002024",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 82.480736,
+        "type": "journal-article",
+        "title": "REFLECTIONS ON FREQUENCY EFFECTS IN LANGUAGE PROCESSING",
+        "year": 2002,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "24",
+        "issue": "2",
+        "page": "297-339",
+        "DOI": "10.1017/s0272263102002140",
+        "URL": "https://doi.org/10.1017/s0272263102002140",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 72.75949,
+        "type": "journal-article",
+        "title": "DOES FORM-FOCUSED INSTRUCTION AFFECT THE ACQUISITION OF IMPLICIT KNOWLEDGE?",
+        "year": 2002,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "24",
+        "issue": "2",
+        "page": "223-236",
+        "DOI": "10.1017/s0272263102002073",
+        "URL": "https://doi.org/10.1017/s0272263102002073",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 72.74087,
+        "type": "journal-article",
+        "title": "FREQUENCY EFFECTS AND SECOND LANGUAGE ACQUISITION",
+        "year": 2002,
+        "authors": [
+          "Susan M. Gass",
+          "Alison Mackey"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "24",
+        "issue": "2",
+        "page": "249-260",
+        "DOI": "10.1017/s0272263102002097",
+        "URL": "https://doi.org/10.1017/s0272263102002097",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 71.59805,
+        "type": "journal-article",
+        "title": "MEASURING IMPLICIT AND EXPLICIT KNOWLEDGE OF A SECOND LANGUAGE: A Psychometric Study",
+        "year": 2005,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "27",
+        "issue": "02",
+        "page": null,
+        "DOI": "10.1017/s0272263105050096",
+        "URL": "https://doi.org/10.1017/s0272263105050096",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING",
+        "year": 2002,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "doi": "https://doi.org/10.1017/s0272263102002024",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0272263102002024",
+        "openalex": "https://openalex.org/W2120409145"
+      },
+      {
+        "title": "AT THE INTERFACE: DYNAMIC INTERACTIONS OF EXPLICIT AND IMPLICIT LANGUAGE KNOWLEDGE",
+        "year": 2005,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "doi": "https://doi.org/10.1017/s027226310505014x",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s027226310505014x",
+        "openalex": "https://openalex.org/W1980240171"
+      },
+      {
+        "title": "MEASURING IMPLICIT AND EXPLICIT KNOWLEDGE OF A SECOND LANGUAGE: A Psychometric Study",
+        "year": 2005,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "doi": "https://doi.org/10.1017/s0272263105050096",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0272263105050096",
+        "openalex": "https://openalex.org/W2147256280"
+      },
+      {
+        "title": "An integrated theory of language production and comprehension",
+        "year": 2013,
+        "authors": [
+          "Martin J. Pickering",
+          "Simon Garrod"
+        ],
+        "doi": "https://doi.org/10.1017/s0140525x12001495",
+        "source": "Behavioral and Brain Sciences",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0140525x12001495",
+        "openalex": "https://openalex.org/W2098212071"
+      },
+      {
+        "title": "The myth of language universals: Language diversity and its importance for cognitive science",
+        "year": 2009,
+        "authors": [
+          "Nicholas Evans",
+          "Stephen C. Levinson"
+        ],
+        "doi": "https://doi.org/10.1017/s0140525x0999094x",
+        "source": "Behavioral and Brain Sciences",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0140525x0999094x",
+        "openalex": "https://openalex.org/W2000196122"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "raw": "Long, M. H. (1996). The role of the linguistic environment in second language acquisition. In W. C. Ritchie & T. K. Bhatia (Eds.), Handbook of Second Language Acquisition.",
+    "guessed_title": "The role of the linguistic environment in second language acquisition",
+    "guessed_year": 1996,
+    "first_author": "Long",
+    "crossref": [
+      {
+        "score": 91.06482,
+        "type": "book-chapter",
+        "title": "The Role of the Linguistic Environment in Second Language Acquisition",
+        "year": 1996,
+        "authors": [
+          "Michael H. Long"
+        ],
+        "container": "Handbook of Second Language Acquisition",
+        "publisher": "Elsevier",
+        "volume": null,
+        "issue": null,
+        "page": "413-468",
+        "DOI": "10.1016/b978-012589042-7/50015-3",
+        "URL": "https://doi.org/10.1016/b978-012589042-7/50015-3",
+        "ISBN": [
+          "9780125890427"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 89.51083,
+        "type": "book-chapter",
+        "title": "Second Language Acquisition",
+        "year": 1996,
+        "authors": [
+          "William C. Ritchie",
+          "Tej K. Bhatia"
+        ],
+        "container": "Handbook of Second Language Acquisition",
+        "publisher": "Elsevier",
+        "volume": null,
+        "issue": null,
+        "page": "1-46",
+        "DOI": "10.1016/b978-012589042-7/50003-7",
+        "URL": "https://doi.org/10.1016/b978-012589042-7/50003-7",
+        "ISBN": [
+          "9780125890427"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 87.3915,
+        "type": "book-chapter",
+        "title": "The Role of the Linguistic Environment in Second Language Acquisition",
+        "year": 1996,
+        "authors": [
+          "Michael H. Long"
+        ],
+        "container": "Handbook of Second Language Acquisition",
+        "publisher": "BRILL",
+        "volume": null,
+        "issue": null,
+        "page": "413-468",
+        "DOI": "10.1163/9789004653450_017",
+        "URL": "https://doi.org/10.1163/9789004653450_017",
+        "ISBN": [
+          "9789004653450",
+          "9780125890434",
+          "9780125890434",
+          "9789004653450"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 86.01221,
+        "type": "book-chapter",
+        "title": "Bilingual Language Mixing, Universal Grammar, and Second Language Acquisition",
+        "year": 1996,
+        "authors": [
+          "Tej K. Bhatia",
+          "William C. Ritchie"
+        ],
+        "container": "Handbook of Second Language Acquisition",
+        "publisher": "Elsevier",
+        "volume": null,
+        "issue": null,
+        "page": "627-688",
+        "DOI": "10.1016/b978-012589042-7/50021-9",
+        "URL": "https://doi.org/10.1016/b978-012589042-7/50021-9",
+        "ISBN": [
+          "9780125890427"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 82.312614,
+        "type": "book-chapter",
+        "title": "Second Language Acquisition: Introduction, Foundations, and Overview",
+        "year": 1996,
+        "authors": [
+          "William C. Ritchie",
+          "Tej K. Bhatia"
+        ],
+        "container": "Handbook of Second Language Acquisition",
+        "publisher": "BRILL",
+        "volume": null,
+        "issue": null,
+        "page": "1-46",
+        "DOI": "10.1163/9789004653450_005",
+        "URL": "https://doi.org/10.1163/9789004653450_005",
+        "ISBN": [
+          "9789004653450",
+          "9780125890434",
+          "9780125890434",
+          "9789004653450"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "The Role of the Linguistic Environment in Second Language Acquisition",
+        "year": 1996,
+        "authors": [
+          "Michael H. Long"
+        ],
+        "doi": "https://doi.org/10.1016/b978-012589042-7/50015-3",
+        "source": "Elsevier eBooks",
+        "host_organization": "Elsevier BV",
+        "landing_page": "https://doi.org/10.1016/b978-012589042-7/50015-3",
+        "openalex": "https://openalex.org/W34578900"
+      },
+      {
+        "title": "<b>Handbook of second language acquisition.</b> Ed. by William C. Ritchie and Tej K. Bhatia San Diego: Academic Press, 1996. Pp. xxv, 758. $69.95.",
+        "year": 1999,
+        "authors": [
+          "Margaret Thomas"
+        ],
+        "doi": "https://doi.org/10.2307/417479",
+        "source": "Language",
+        "host_organization": "Linguistic Society of America",
+        "landing_page": "https://doi.org/10.2307/417479",
+        "openalex": "https://openalex.org/W2094492495"
+      },
+      {
+        "title": "The New Handbook of Second Language Acquisition",
+        "year": 2009,
+        "authors": [
+          "William C. Ritchie",
+          "Tej K. Bhatia"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=017699303&amp;sequence=000003&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+        "openalex": "https://openalex.org/W1570809594"
+      },
+      {
+        "title": "Language and woman's place",
+        "year": 1973,
+        "authors": [
+          "Robin Tolmach Lakoff"
+        ],
+        "doi": "https://doi.org/10.1017/s0047404500000051",
+        "source": "Language in Society",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0047404500000051",
+        "openalex": "https://openalex.org/W2127063197"
+      },
+      {
+        "title": "Motivation and second language acquisition",
+        "year": 2007,
+        "authors": [
+          "R. C. Gardner"
+        ],
+        "doi": "https://doi.org/10.30827/digibug.31616",
+        "source": "Porta Linguarum Revista Interuniversitaria de Didáctica de las Lenguas Extranjeras",
+        "host_organization": "Rovira i Virgili University",
+        "landing_page": "https://doi.org/10.30827/digibug.31616",
+        "openalex": "https://openalex.org/W2034764148"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "raw": "Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological Processes.",
+    "guessed_title": "Mind in Society: The Development of Higher Psychological Processes",
+    "guessed_year": 1978,
+    "first_author": "Vygotsky",
+    "crossref": [
+      {
+        "score": 51.811478,
+        "type": "book-chapter",
+        "title": "Biographical Note on",
+        "year": 1980,
+        "authors": [
+          "L. S. Vygotsky"
+        ],
+        "container": "Mind in Society",
+        "publisher": "Harvard University Press",
+        "volume": null,
+        "issue": null,
+        "page": "15-16",
+        "DOI": "10.2307/j.ctvjf9vz4.5",
+        "URL": "https://doi.org/10.2307/j.ctvjf9vz4.5",
+        "ISBN": [
+          "9780674076686",
+          "9780674576285"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 48.808315,
+        "type": "monograph",
+        "title": "Mind in Society",
+        "year": 1980,
+        "authors": [
+          "L. S. VYGOTSKY"
+        ],
+        "container": null,
+        "publisher": "Harvard University Press",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.2307/j.ctvjf9vz4",
+        "URL": "https://doi.org/10.2307/j.ctvjf9vz4",
+        "ISBN": [
+          "9780674076686",
+          "9780674576285"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 43.15777,
+        "type": "book-chapter",
+        "title": "Internalization of Higher Psychological Functions",
+        "year": 1980,
+        "authors": [],
+        "container": "Mind in Society",
+        "publisher": "Harvard University Press",
+        "volume": null,
+        "issue": null,
+        "page": "52-57",
+        "DOI": "10.2307/j.ctvjf9vz4.9",
+        "URL": "https://doi.org/10.2307/j.ctvjf9vz4.9",
+        "ISBN": [
+          "9780674076686",
+          "9780674576285"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 42.86461,
+        "type": "book-chapter",
+        "title": "Notes",
+        "year": 1980,
+        "authors": [],
+        "container": "Mind in Society",
+        "publisher": "Harvard University Press",
+        "volume": null,
+        "issue": null,
+        "page": "135-140",
+        "DOI": "10.2307/j.ctvjf9vz4.15",
+        "URL": "https://doi.org/10.2307/j.ctvjf9vz4.15",
+        "ISBN": null,
+        "ISSN": null
+      },
+      {
+        "score": 42.84849,
+        "type": "book-chapter",
+        "title": "Index",
+        "year": 1980,
+        "authors": [],
+        "container": "Mind in Society",
+        "publisher": "Harvard University Press",
+        "volume": null,
+        "issue": null,
+        "page": "153-160",
+        "DOI": "10.2307/j.ctvjf9vz4.17",
+        "URL": "https://doi.org/10.2307/j.ctvjf9vz4.17",
+        "ISBN": null,
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "year": 1978,
+        "authors": [
+          "L. S. Vygotsky"
+        ],
+        "doi": null,
+        "source": "Medical Entomology and Zoology",
+        "host_organization": "Japan Society of Medical Entomology and Zoology",
+        "landing_page": "https://ci.nii.ac.jp/ncid/BA03570814",
+        "openalex": "https://openalex.org/W2135943618"
+      },
+      {
+        "title": "Mind in society: The development of higher psychological processes. L. S. Vygotsky.",
+        "year": 1978,
+        "authors": [
+          "Michael Cole",
+          "Vera John‐Steiner",
+          "Sylvia Scribner",
+          "Ellen Souberman"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://psycnet.apa.org/record/1979-28227-000",
+        "openalex": "https://openalex.org/W2783644464"
+      },
+      {
+        "title": "L. S. Vygotsky: Mind in Society. The Development of Higher Psychological Processes",
+        "year": 1979,
+        "authors": [
+          "C. P. D.",
+          "L. S. Vygotsky",
+          "Michael Cole",
+          "Vera John‐Steiner",
+          "Sylvia Scribner"
+        ],
+        "doi": "https://doi.org/10.2307/1421493",
+        "source": "The American Journal of Psychology",
+        "host_organization": "University of Illinois Press",
+        "landing_page": "https://doi.org/10.2307/1421493",
+        "openalex": "https://openalex.org/W2313570077"
+      },
+      {
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "year": 1980,
+        "authors": [
+          "Richard Swe Dberg"
+        ],
+        "doi": "https://doi.org/10.1177/003682378004400121",
+        "source": "Science & Society",
+        "host_organization": "Guilford Press",
+        "landing_page": "https://doi.org/10.1177/003682378004400121",
+        "openalex": "https://openalex.org/W4413778572"
+      },
+      {
+        "title": "General and Theoretical: <b>Mind in Society: The Development of Higher Psychological Processes</b>. <i>L. S. Vygotsky</i>",
+        "year": 1979,
+        "authors": [
+          "Sue Taylor Parker"
+        ],
+        "doi": "https://doi.org/10.1525/aa.1979.81.4.02a00580",
+        "source": "American Anthropologist",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.1525/aa.1979.81.4.02a00580",
+        "openalex": "https://openalex.org/W1735504761"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "raw": "Ellis, R. (2003). Task-based Language Learning and Teaching.",
+    "guessed_title": "Task-based Language Learning and Teaching",
+    "guessed_year": 2003,
+    "first_author": "Ellis",
+    "crossref": [
+      {
+        "score": 47.808517,
+        "type": "journal-article",
+        "title": "Task-based Language Learning and Teaching",
+        "year": 2003,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "container": "Asian Journal of English Language Teaching",
+        "publisher": "The Chinese University of Hong Kong Library",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.65961/ajelt-2003-1-009",
+        "URL": "https://doi.org/10.65961/ajelt-2003-1-009",
+        "ISBN": null,
+        "ISSN": [
+          "2333-7192",
+          "1026-2652"
+        ]
+      },
+      {
+        "score": 44.681885,
+        "type": "journal-article",
+        "title": "Options in a task-based language-teaching curriculum",
+        "year": 2021,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "container": "TASK. Journal on Task-Based Language Teaching and Learning",
+        "publisher": "John Benjamins Publishing Company",
+        "volume": "1",
+        "issue": "1",
+        "page": "11-46",
+        "DOI": "10.1075/task.00002.ell",
+        "URL": "https://doi.org/10.1075/task.00002.ell",
+        "ISBN": null,
+        "ISSN": [
+          "2666-1748",
+          "2666-1756"
+        ]
+      },
+      {
+        "score": 40.921246,
+        "type": "journal-article",
+        "title": "TBLT in context",
+        "year": 2022,
+        "authors": [
+          "Koen Van Gorp",
+          "Kris Van den Branden"
+        ],
+        "container": "TASK. Journal on Task-Based Language Teaching and Learning",
+        "publisher": "John Benjamins Publishing Company",
+        "volume": "2",
+        "issue": "2",
+        "page": "269-285",
+        "DOI": "10.1075/task.00015.int",
+        "URL": "https://doi.org/10.1075/task.00015.int",
+        "ISBN": null,
+        "ISSN": [
+          "2666-1748",
+          "2666-1756"
+        ]
+      },
+      {
+        "score": 39.405045,
+        "type": "journal",
+        "title": "TASK. Journal on Task-Based Language Teaching and Learning",
+        "year": null,
+        "authors": [],
+        "container": null,
+        "publisher": "John Benjamins Publishing Company",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1075/task",
+        "URL": "https://doi.org/10.1075/task",
+        "ISBN": null,
+        "ISSN": [
+          "2666-1748",
+          "2666-1756"
+        ]
+      },
+      {
+        "score": 38.89461,
+        "type": "monograph",
+        "title": "Reflections on Task-Based Language Teaching",
+        "year": 2018,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "container": null,
+        "publisher": "Multilingual Matters",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.21832/9781788920148",
+        "URL": "https://doi.org/10.21832/9781788920148",
+        "ISBN": [
+          "9781788920148"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "TASK-BASED LANGUAGE LEARNING AND TEACHING",
+        "year": 2004,
+        "authors": [
+          "Alison Mackey"
+        ],
+        "doi": "https://doi.org/10.1017/s0272263104293056",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0272263104293056",
+        "openalex": "https://openalex.org/W2143370312"
+      },
+      {
+        "title": "Task-based Language Learning and Teaching",
+        "year": 2003,
+        "authors": [
+          "Rod Ellis"
+        ],
+        "doi": "https://doi.org/10.65961/ajelt-2003-1-009",
+        "source": "Asian Journal of English Language Teaching",
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.65961/ajelt-2003-1-009",
+        "openalex": "https://openalex.org/W653288160"
+      },
+      {
+        "title": "Task-Based Language Learning and Teaching with Technology",
+        "year": 2010,
+        "authors": [
+          "Michael Thomas",
+          "Hayo Reinders"
+        ],
+        "doi": "https://doi.org/10.5040/9781474212366",
+        "source": "Bloomsbury Academic eBooks",
+        "host_organization": null,
+        "landing_page": "http://doi.org/10.5040/9781474212366",
+        "openalex": "https://openalex.org/W1605586197"
+      },
+      {
+        "title": "Principles of Language Learning and Teaching",
+        "year": 1981,
+        "authors": [
+          "Alice S. Horning",
+          "H. Douglas Brown"
+        ],
+        "doi": "https://doi.org/10.2307/327392",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/327392",
+        "openalex": "https://openalex.org/W2145998149"
+      },
+      {
+        "title": "Task-based language learning and teaching: An action-research study",
+        "year": 2014,
+        "authors": [
+          "Megan Calvert",
+          "Younghee Sheen"
+        ],
+        "doi": "https://doi.org/10.1177/1362168814547037",
+        "source": "Language Teaching Research",
+        "host_organization": "SAGE Publishing",
+        "landing_page": "https://doi.org/10.1177/1362168814547037",
+        "openalex": "https://openalex.org/W2094027873"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "raw": "Selinker, L. (1972). Interlanguage. International Review of Applied Linguistics in Language Teaching, 10(3), 209-231.",
+    "guessed_title": "Interlanguage",
+    "guessed_year": 1972,
+    "first_author": "Selinker",
+    "crossref": [
+      {
+        "score": 71.85586,
+        "type": "journal-article",
+        "title": "INTERLANGUAGE",
+        "year": 1972,
+        "authors": [
+          "Larry Selinker"
+        ],
+        "container": "IRAL - International Review of Applied Linguistics in Language Teaching",
+        "publisher": "Walter de Gruyter GmbH",
+        "volume": "10",
+        "issue": "1-4",
+        "page": null,
+        "DOI": "10.1515/iral.1972.10.1-4.209",
+        "URL": "https://doi.org/10.1515/iral.1972.10.1-4.209",
+        "ISBN": null,
+        "ISSN": [
+          "0019-042X",
+          "1613-4141"
+        ]
+      },
+      {
+        "score": 56.927803,
+        "type": "journal-article",
+        "title": "Covariation between temporal interlanguage features and nonverbal event categorisation",
+        "year": 2017,
+        "authors": [
+          "Norbert Vanek",
+          "Larry Selinker"
+        ],
+        "container": "International Review of Applied Linguistics in Language Teaching",
+        "publisher": "Walter de Gruyter GmbH",
+        "volume": "55",
+        "issue": "3",
+        "page": null,
+        "DOI": "10.1515/iral-2017-0106",
+        "URL": "https://doi.org/10.1515/iral-2017-0106",
+        "ISBN": null,
+        "ISSN": [
+          "0019-042X",
+          "1613-4141"
+        ]
+      },
+      {
+        "score": 48.648846,
+        "type": "journal-article",
+        "title": "Using the discourse domain hypothesis of interlanguage to teach scientific concepts: Report on a case study in secondary education",
+        "year": 2017,
+        "authors": [
+          "Fernando Naiditch",
+          "Larry Selinker"
+        ],
+        "container": "International Review of Applied Linguistics in Language Teaching",
+        "publisher": "Walter de Gruyter GmbH",
+        "volume": "55",
+        "issue": "4",
+        "page": "413-454",
+        "DOI": "10.1515/iral-2017-0149",
+        "URL": "https://doi.org/10.1515/iral-2017-0149",
+        "ISBN": null,
+        "ISSN": [
+          "0019-042X",
+          "1613-4141"
+        ]
+      },
+      {
+        "score": 47.993954,
+        "type": "journal-article",
+        "title": "THE ROLE OF INTERLANGUAGE IN FOREIGN LANGUAGE TEACHING",
+        "year": 1998,
+        "authors": [
+          "Gerhard Nickel"
+        ],
+        "container": "IRAL - International Review of Applied Linguistics in Language Teaching",
+        "publisher": "Walter de Gruyter GmbH",
+        "volume": "36",
+        "issue": "1",
+        "page": "1-10",
+        "DOI": "10.1515/iral.1998.36.1.1",
+        "URL": "https://doi.org/10.1515/iral.1998.36.1.1",
+        "ISBN": null,
+        "ISSN": [
+          "0019-042X",
+          "1613-4141"
+        ]
+      },
+      {
+        "score": 46.601067,
+        "type": "book-chapter",
+        "title": "Chapter 10. Interlanguage 40 years on",
+        "year": 2014,
+        "authors": [
+          "Larry Selinker"
+        ],
+        "container": "Language Learning &amp; Language Teaching",
+        "publisher": "John Benjamins Publishing Company",
+        "volume": null,
+        "issue": null,
+        "page": "221-246",
+        "DOI": "10.1075/lllt.39.12ch10",
+        "URL": "https://doi.org/10.1075/lllt.39.12ch10",
+        "ISBN": [
+          "9789027213198",
+          "9789027213204",
+          "9789027270498"
+        ],
+        "ISSN": [
+          "1569-9471"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "INTERLANGUAGE",
+        "year": 1972,
+        "authors": [
+          "Larry Selinker"
+        ],
+        "doi": "https://doi.org/10.1515/iral.1972.10.1-4.209",
+        "source": "IRAL - International Review of Applied Linguistics in Language Teaching",
+        "host_organization": "De Gruyter",
+        "landing_page": "https://doi.org/10.1515/iral.1972.10.1-4.209",
+        "openalex": "https://openalex.org/W4230193245"
+      },
+      {
+        "title": "Error Analysis and Interlanguage",
+        "year": 1983,
+        "authors": [
+          "Milton M. Azevedo",
+          "S. Pit Corder"
+        ],
+        "doi": "https://doi.org/10.2307/326720",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/326720",
+        "openalex": "https://openalex.org/W2158083885"
+      },
+      {
+        "title": "Strategies in interlanguage communication",
+        "year": 1983,
+        "authors": [
+          "Claus Færch",
+          "Gabriele Kasper"
+        ],
+        "doi": null,
+        "source": "Longman eBooks",
+        "host_organization": "Longman",
+        "landing_page": "https://ci.nii.ac.jp/ncid/BA00586181",
+        "openalex": "https://openalex.org/W656197035"
+      },
+      {
+        "title": "Acquisition in Interlanguage Pragmatics",
+        "year": 2003,
+        "authors": [
+          "Anne Barron"
+        ],
+        "doi": "https://doi.org/10.1075/pbns.108",
+        "source": "Pragmatics & beyond. New series",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/pbns.108",
+        "openalex": "https://openalex.org/W989607066"
+      },
+      {
+        "title": "Group Work, Interlanguage Talk, and Second Language Acquisition",
+        "year": 1985,
+        "authors": [
+          "Michael H. Long",
+          "Patricia A. Porter"
+        ],
+        "doi": "https://doi.org/10.2307/3586827",
+        "source": "TESOL Quarterly",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/3586827",
+        "openalex": "https://openalex.org/W2131207094"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "raw": "Kasper, G., & Rose, K. R. (2002). Pragmatic Development in a Second Language.",
+    "guessed_title": "Pragmatic Development in a Second Language",
+    "guessed_year": 2002,
+    "first_author": "Kasper",
+    "crossref": [
+      {
+        "score": 53.200275,
+        "type": "journal-article",
+        "title": "Introduction to Second Language Pragmatic Development",
+        "year": 2002,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "container": "Language Learning",
+        "publisher": "Wiley",
+        "volume": "52",
+        "issue": "s1",
+        "page": "1-11",
+        "DOI": "10.1111/j.1467-1770.2002.tb00022.x",
+        "URL": "https://doi.org/10.1111/j.1467-1770.2002.tb00022.x",
+        "ISBN": null,
+        "ISSN": [
+          "0023-8333",
+          "1467-9922"
+        ]
+      },
+      {
+        "score": 53.17054,
+        "type": "journal-article",
+        "title": "Theories of Second Language Pragmatic Development",
+        "year": 2002,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "container": "Language Learning",
+        "publisher": "Wiley",
+        "volume": "52",
+        "issue": "s1",
+        "page": "13-62",
+        "DOI": "10.1111/j.1467-1770.2002.tb00023.x",
+        "URL": "https://doi.org/10.1111/j.1467-1770.2002.tb00023.x",
+        "ISBN": null,
+        "ISSN": [
+          "0023-8333",
+          "1467-9922"
+        ]
+      },
+      {
+        "score": 45.7566,
+        "type": "journal-article",
+        "title": "Individual Differences in L2 Pragmatic Development",
+        "year": 2002,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "container": "Language Learning",
+        "publisher": "Wiley",
+        "volume": "52",
+        "issue": "s1",
+        "page": "275-303",
+        "DOI": "10.1111/j.1467-1770.2002.tb00029.x",
+        "URL": "https://doi.org/10.1111/j.1467-1770.2002.tb00029.x",
+        "ISBN": null,
+        "ISSN": [
+          "0023-8333",
+          "1467-9922"
+        ]
+      },
+      {
+        "score": 39.468014,
+        "type": "journal-article",
+        "title": "Developmental Patterns in Second Language Pragmatics",
+        "year": 2002,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "container": "Language Learning",
+        "publisher": "Wiley",
+        "volume": "52",
+        "issue": "s1",
+        "page": "117-158",
+        "DOI": "10.1111/j.1467-1770.2002.tb00025.x",
+        "URL": "https://doi.org/10.1111/j.1467-1770.2002.tb00025.x",
+        "ISBN": null,
+        "ISSN": [
+          "0023-8333",
+          "1467-9922"
+        ]
+      },
+      {
+        "score": 38.238148,
+        "type": "journal-article",
+        "title": "The Role of Instruction in Learning Second Language Pragmatics",
+        "year": 2002,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "container": "Language Learning",
+        "publisher": "Wiley",
+        "volume": "52",
+        "issue": "s1",
+        "page": "237-273",
+        "DOI": "10.1111/j.1467-1770.2002.tb00028.x",
+        "URL": "https://doi.org/10.1111/j.1467-1770.2002.tb00028.x",
+        "ISBN": null,
+        "ISSN": [
+          "0023-8333",
+          "1467-9922"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Pragmatic Development in a Second Language",
+        "year": 2003,
+        "authors": [
+          "Gabriele Kasper",
+          "Kenneth R. Rose"
+        ],
+        "doi": null,
+        "source": "Medical Entomology and Zoology",
+        "host_organization": "Japan Society of Medical Entomology and Zoology",
+        "landing_page": "http://ci.nii.ac.jp/ncid/BA63190323",
+        "openalex": "https://openalex.org/W1601541472"
+      },
+      {
+        "title": "Principles of Language Learning and Teaching",
+        "year": 1981,
+        "authors": [
+          "Alice S. Horning",
+          "H. Douglas Brown"
+        ],
+        "doi": "https://doi.org/10.2307/327392",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/327392",
+        "openalex": "https://openalex.org/W2145998149"
+      },
+      {
+        "title": "On the effects of instruction in second language pragmatics",
+        "year": 2005,
+        "authors": [
+          "Kenneth R. Rose"
+        ],
+        "doi": "https://doi.org/10.1016/j.system.2005.06.003",
+        "source": "System",
+        "host_organization": "Elsevier BV",
+        "landing_page": "https://doi.org/10.1016/j.system.2005.06.003",
+        "openalex": "https://openalex.org/W2069876783"
+      },
+      {
+        "title": "Second Language Pragmatics",
+        "year": 2018,
+        "authors": [
+          "Jonathan Culpeper",
+          "Alison Mackey",
+          "Naoko Taguchi"
+        ],
+        "doi": "https://doi.org/10.4324/9781315692388",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9781315692388",
+        "openalex": "https://openalex.org/W2970444739"
+      },
+      {
+        "title": "Developmental Pragmatics",
+        "year": 2023,
+        "authors": [
+          "Weihua Zhu"
+        ],
+        "doi": "https://doi.org/10.1093/obo/9780199772810-0314",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://dx.doi.org/10.1093/obo/9780199772810-0314",
+        "openalex": "https://openalex.org/W4387937121"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "raw": "Norton, B. (1995). Social identity, investment, and language learning. TESOL Quarterly, 29(1), 9-31.",
+    "guessed_title": "Social identity, investment, and language learning",
+    "guessed_year": 1995,
+    "first_author": "Norton",
+    "crossref": [
+      {
+        "score": 67.53083,
+        "type": "journal-article",
+        "title": "Social Identity, Investment, and Language Learning",
+        "year": 1995,
+        "authors": [
+          "Bonny Norton Peirce"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "29",
+        "issue": "1",
+        "page": "9",
+        "DOI": "10.2307/3587803",
+        "URL": "https://doi.org/10.2307/3587803",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 59.476234,
+        "type": "journal-article",
+        "title": "Comments on Bonny Norton Peirce's \"Social Identity, Investment, and Language Learning\": A Reader Reacts",
+        "year": 1996,
+        "authors": [
+          "Stephen Price"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "30",
+        "issue": "2",
+        "page": "331",
+        "DOI": "10.2307/3588147",
+        "URL": "https://doi.org/10.2307/3588147",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 56.736797,
+        "type": "journal-article",
+        "title": "Comments on Bonny Norton Peirce's \"Social Identity, Investment, and Language Learning\": Interpreting Data: The Role of Theory",
+        "year": 1996,
+        "authors": [
+          "Bonny Norton Peirce"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "30",
+        "issue": "2",
+        "page": "337",
+        "DOI": "10.2307/3588148",
+        "URL": "https://doi.org/10.2307/3588148",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 52.35498,
+        "type": "journal-article",
+        "title": "Language, Identity, and the Ownership of English",
+        "year": 1997,
+        "authors": [
+          "Bonny Norton"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "31",
+        "issue": "3",
+        "page": "409",
+        "DOI": "10.2307/3587831",
+        "URL": "https://doi.org/10.2307/3587831",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 49.43416,
+        "type": "journal-article",
+        "title": "Identity and Language Learning: Back to the Future",
+        "year": 2016,
+        "authors": [
+          "Bonny Norton"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "Wiley",
+        "volume": "50",
+        "issue": "2",
+        "page": "475-479",
+        "DOI": "10.1002/tesq.293",
+        "URL": "https://doi.org/10.1002/tesq.293",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322",
+          "1545-7249"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Social Identity, Investment, and Language Learning",
+        "year": 1995,
+        "authors": [
+          "Bonny Norton Peirce"
+        ],
+        "doi": "https://doi.org/10.2307/3587803",
+        "source": "TESOL Quarterly",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/3587803",
+        "openalex": "https://openalex.org/W2075617627"
+      },
+      {
+        "title": "Identity, language learning, and social change",
+        "year": 2011,
+        "authors": [
+          "Bonny Norton",
+          "Kelleen Toohey"
+        ],
+        "doi": "https://doi.org/10.1017/s0261444811000309",
+        "source": "Language Teaching",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0261444811000309",
+        "openalex": "https://openalex.org/W1966772633"
+      },
+      {
+        "title": "Identity and Language Learning",
+        "year": 2013,
+        "authors": [
+          "Bonny Norton"
+        ],
+        "doi": "https://doi.org/10.21832/9781783090563",
+        "source": "Multilingual Matters eBooks",
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.21832/9781783090563",
+        "openalex": "https://openalex.org/W230660992"
+      },
+      {
+        "title": "Comments on Bonny Norton Peirce's \"Social Identity, Investment, and Language Learning\": A Reader Reacts",
+        "year": 1996,
+        "authors": [
+          "Stephen Price"
+        ],
+        "doi": "https://doi.org/10.2307/3588147",
+        "source": "TESOL Quarterly",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/3588147",
+        "openalex": "https://openalex.org/W2064471588"
+      },
+      {
+        "title": "Identity and a Model of Investment in Applied Linguistics",
+        "year": 2015,
+        "authors": [
+          "Ron Darvin",
+          "Bonny Norton"
+        ],
+        "doi": "https://doi.org/10.1017/s0267190514000191",
+        "source": "Annual Review of Applied Linguistics",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0267190514000191",
+        "openalex": "https://openalex.org/W1995814878"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "raw": "Dörnyei, Z. (2005). The Psychology of the Language Learner: Individual Differences in Second Language Acquisition.",
+    "guessed_title": "The Psychology of the Language Learner: Individual Differences in Second Language Acquisition",
+    "guessed_year": 2005,
+    "first_author": "Dörnyei",
+    "crossref": [
+      {
+        "score": 64.514565,
+        "type": "journal-article",
+        "title": "<i>The Psychology of the Language Learner. Individual Differences in Second Language Acquisition</i> Edited by DÖRNYEI, ZOLTÁN",
+        "year": 2007,
+        "authors": [
+          "ROBERT O. GOEBEL"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "91",
+        "issue": "1",
+        "page": "125-127",
+        "DOI": "10.1111/j.1540-4781.2007.00514_5.x",
+        "URL": "https://doi.org/10.1111/j.1540-4781.2007.00514_5.x",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902",
+          "1540-4781"
+        ]
+      },
+      {
+        "score": 62.650845,
+        "type": "journal-article",
+        "title": "Book review: Zoltán Dörnyei, 2005: The psychology of the language learner: Individual differences in second language acquisition. Mahwah, NJ: Lawrence Erlbaum. 270 pp. $29.95 (PB). ISBN 0—8058—6018—5",
+        "year": 2007,
+        "authors": [
+          "Elvis Wagner"
+        ],
+        "container": "Language Teaching Research",
+        "publisher": "SAGE Publications",
+        "volume": "11",
+        "issue": "4",
+        "page": "506-509",
+        "DOI": "10.1177/13621688070110040802",
+        "URL": "https://doi.org/10.1177/13621688070110040802",
+        "ISBN": null,
+        "ISSN": [
+          "1362-1688",
+          "1477-0954"
+        ]
+      },
+      {
+        "score": 61.51116,
+        "type": "other",
+        "title": "Individual Differences in Second Language Learning",
+        "year": 2003,
+        "authors": [
+          "Zoltán Dörnyei",
+          "Peter Skehan"
+        ],
+        "container": "The Handbook of Second Language Acquisition",
+        "publisher": "Wiley",
+        "volume": null,
+        "issue": null,
+        "page": "589-630",
+        "DOI": "10.1002/9780470756492.ch18",
+        "URL": "https://doi.org/10.1002/9780470756492.ch18",
+        "ISBN": [
+          "9780631217541",
+          "9780470756492"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 59.65207,
+        "type": "journal-article",
+        "title": "THE PSYCHOLOGY OF THE LANGUAGE LEARNER: INDIVIDUAL DIFFERENCES IN \nSECOND LANGUAGE ACQUISITION",
+        "year": 2007,
+        "authors": [
+          "Paula M. Winke"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "29",
+        "issue": "1",
+        "page": "143-144",
+        "DOI": "10.1017/s0272263107310061",
+        "URL": "https://doi.org/10.1017/s0272263107310061",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 55.757763,
+        "type": "other",
+        "title": "The Relationship between Language Aptitude and Language Learning Motivation: Individual Differences from a Dynamic Systems Perspective",
+        "year": 2010,
+        "authors": [
+          "Zoltán Dörnyei"
+        ],
+        "container": "The Bloomsbury Companion to Second Language Acquisition",
+        "publisher": "Bloomsbury Publishing (UK)",
+        "volume": null,
+        "issue": null,
+        "page": "247-267",
+        "DOI": "10.5040/9781474212397.ch-009",
+        "URL": "https://doi.org/10.5040/9781474212397.ch-009",
+        "ISBN": [
+          "9781474212397",
+          "9780826495068"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "The Psychology of the Language Learner: Individual Differences in Second Language Acquisition",
+        "year": 2005,
+        "authors": [
+          "Zoltán Dörnyei"
+        ],
+        "doi": "https://doi.org/10.4324/9781410613349",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=013214981&amp;sequence=000002&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+        "openalex": "https://openalex.org/W1551383178"
+      },
+      {
+        "title": "THE PSYCHOLOGY OF THE LANGUAGE LEARNER: INDIVIDUAL DIFFERENCES IN SECOND LANGUAGE ACQUISITION",
+        "year": 2007,
+        "authors": [
+          "Paula Winke"
+        ],
+        "doi": "https://doi.org/10.1017/s0272263107310061",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0272263107310061",
+        "openalex": "https://openalex.org/W2104922176"
+      },
+      {
+        "title": "The Psychology of the Language Learner",
+        "year": 2014,
+        "authors": [
+          "Zoltán Dörnyei"
+        ],
+        "doi": "https://doi.org/10.4324/9781410613349",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9781410613349",
+        "openalex": "https://openalex.org/W4231950466"
+      },
+      {
+        "title": "Individual differences in second language acquisition",
+        "year": 2006,
+        "authors": [
+          "Zoltán Dörnyei"
+        ],
+        "doi": "https://doi.org/10.1075/aila.19.05dor",
+        "source": "AILA Review",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/aila.19.05dor",
+        "openalex": "https://openalex.org/W1974734769"
+      },
+      {
+        "title": "Book review: Zoltán Dörnyei, 2005: The psychology of the language learner: Individual differences in second language acquisition. Mahwah, NJ: Lawrence Erlbaum. 270 pp. $29.95 (PB). ISBN 0—8058—6018—5",
+        "year": 2007,
+        "authors": [
+          "Elvis Wagner"
+        ],
+        "doi": "https://doi.org/10.1177/13621688070110040802",
+        "source": "Language Teaching Research",
+        "host_organization": "SAGE Publishing",
+        "landing_page": "https://doi.org/10.1177/13621688070110040802",
+        "openalex": "https://openalex.org/W2090918915"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "raw": "Krashen, S. D. (1982). Principles and Practice in Second Language Acquisition.",
+    "guessed_title": "Principles and Practice in Second Language Acquisition",
+    "guessed_year": 1982,
+    "first_author": "Krashen",
+    "crossref": [
+      {
+        "score": 47.79412,
+        "type": "journal-article",
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Theodore V. Higgs",
+          "Stephen D. Krashen"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "67",
+        "issue": "2",
+        "page": "168",
+        "DOI": "10.2307/328293",
+        "URL": "https://doi.org/10.2307/328293",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902"
+        ]
+      },
+      {
+        "score": 47.21678,
+        "type": "journal-article",
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Karl J. Krahnke",
+          "Stephen D. Krashen"
+        ],
+        "container": "TESOL Quarterly",
+        "publisher": "JSTOR",
+        "volume": "17",
+        "issue": "2",
+        "page": "300",
+        "DOI": "10.2307/3586656",
+        "URL": "https://doi.org/10.2307/3586656",
+        "ISBN": null,
+        "ISSN": [
+          "0039-8322"
+        ]
+      },
+      {
+        "score": 45.595596,
+        "type": "journal-article",
+        "title": "Second Language Acquisition and Second Language Learning. Stephen D. Krashen Oxford: Pergamon Press, 1981. Pp. 151.",
+        "year": 1982,
+        "authors": [
+          "Joel Walz"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "5",
+        "issue": "1",
+        "page": "134-136",
+        "DOI": "10.1017/s0272263100004733",
+        "URL": "https://doi.org/10.1017/s0272263100004733",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 42.718178,
+        "type": "journal-article",
+        "title": "Research in Second Language Acquisition",
+        "year": 1982,
+        "authors": [
+          "Laurel A. Briscoe",
+          "Robin C. Scarcella",
+          "Stephen D. Krashen"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "66",
+        "issue": "3",
+        "page": "322",
+        "DOI": "10.2307/326641",
+        "URL": "https://doi.org/10.2307/326641",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902"
+        ]
+      },
+      {
+        "score": 40.898705,
+        "type": "journal-article",
+        "title": "Research in Second Language Acqusition: Selected Papers of the Los Angeles Second Language Acquisition Research Forum",
+        "year": 1982,
+        "authors": [
+          "Uwe Reichenbach",
+          "Robin C. Scarcella",
+          "Stephen D. Krashen"
+        ],
+        "container": "The German Quarterly",
+        "publisher": "JSTOR",
+        "volume": "55",
+        "issue": "4",
+        "page": "585",
+        "DOI": "10.2307/404653",
+        "URL": "https://doi.org/10.2307/404653",
+        "ISBN": null,
+        "ISSN": [
+          "0016-8831"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Theodore V. Higgs",
+          "Stephen Krashen"
+        ],
+        "doi": "https://doi.org/10.2307/328293",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/328293",
+        "openalex": "https://openalex.org/W2044275064"
+      },
+      {
+        "title": "Principles and Practice in Second Language Acquisition",
+        "year": 1983,
+        "authors": [
+          "Karl J. Krahnke",
+          "Stephen Krashen"
+        ],
+        "doi": "https://doi.org/10.2307/3586656",
+        "source": "TESOL Quarterly",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/3586656",
+        "openalex": "https://openalex.org/W2004022065"
+      },
+      {
+        "title": "Principles of Language Learning and Teaching",
+        "year": 1981,
+        "authors": [
+          "Alice S. Horning",
+          "H. Douglas Brown"
+        ],
+        "doi": "https://doi.org/10.2307/327392",
+        "source": "Modern Language Journal",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.2307/327392",
+        "openalex": "https://openalex.org/W2145998149"
+      },
+      {
+        "title": "Second Language Acquisition and Task-Based Language Teaching",
+        "year": 2014,
+        "authors": [
+          "Michael H. Long"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://catalogimages.wiley.com/images/db/jimages/9780470658932.jpg",
+        "openalex": "https://openalex.org/W1532556431"
+      },
+      {
+        "title": "Social Science Research: Principles, Methods and Practices",
+        "year": 2019,
+        "authors": [
+          "Anol Bhattacherjee",
+          "Toleman, Mark",
+          "Rowling, Samara",
+          "Frederiks, Anita",
+          "Andersen, Nikki"
+        ],
+        "doi": "https://doi.org/10.26192/q7w89",
+        "source": "University of Southern Queensland ePrints (University of Southern Queensland)",
+        "host_organization": "University of Southern Queensland",
+        "landing_page": null,
+        "openalex": "https://openalex.org/W1598829572"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "raw": "DeKeyser, R. (2007). Skill acquisition theory. In B. VanPatten & J. Williams (Eds.), Theories in Second Language Acquisition.",
+    "guessed_title": "Skill acquisition theory",
+    "guessed_year": 2007,
+    "first_author": "DeKeyser",
+    "crossref": [
+      {
+        "score": 75.492325,
+        "type": "book-chapter",
+        "title": "Skill Acquisition Theory",
+        "year": 2020,
+        "authors": [
+          "Robert DeKeyser"
+        ],
+        "container": "Theories in Second Language Acquisition",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "83-104",
+        "DOI": "10.4324/9780429503986-5",
+        "URL": "https://doi.org/10.4324/9780429503986-5",
+        "ISBN": [
+          "9780429503986"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 73.84591,
+        "type": "book-chapter",
+        "title": "Skill Acquisition Theory",
+        "year": 2025,
+        "authors": [
+          "Robert DeKeyser",
+          "Yuichi Suzuki"
+        ],
+        "container": "Theories in Second Language Acquisition",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "157-182",
+        "DOI": "10.4324/9781003491118-7",
+        "URL": "https://doi.org/10.4324/9781003491118-7",
+        "ISBN": [
+          "9781003491118"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 69.40828,
+        "type": "book",
+        "title": "Theories in Second Language Acquisition",
+        "year": 2014,
+        "authors": [],
+        "container": null,
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.4324/9780203628942",
+        "URL": "https://doi.org/10.4324/9780203628942",
+        "ISBN": [
+          "9781135928537"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 66.97485,
+        "type": "journal-article",
+        "title": "<i>THEORIES IN SECOND LANGUAGE ACQUISITION: AN INTRODUCTION.</i> Bill VanPatten and Jessica Williams (Eds.)",
+        "year": 2008,
+        "authors": [
+          "Enchao Shi"
+        ],
+        "container": "Studies in Second Language Acquisition",
+        "publisher": "Cambridge University Press (CUP)",
+        "volume": "30",
+        "issue": "2",
+        "page": "265-266",
+        "DOI": "10.1017/s0272263108080418",
+        "URL": "https://doi.org/10.1017/s0272263108080418",
+        "ISBN": null,
+        "ISSN": [
+          "0272-2631",
+          "1470-1545"
+        ]
+      },
+      {
+        "score": 62.838562,
+        "type": "book",
+        "title": "Theories in Second Language Acquisition",
+        "year": 2006,
+        "authors": [
+          "Bill VanPatten"
+        ],
+        "container": null,
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.4324/9781410615299",
+        "URL": "https://doi.org/10.4324/9781410615299",
+        "ISBN": [
+          "9781410615299"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Skill Acquisition Theory",
+        "year": 2020,
+        "authors": [
+          "Robert DeKeyser"
+        ],
+        "doi": "https://doi.org/10.4324/9780429503986-5",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9780429503986-5",
+        "openalex": "https://openalex.org/W3007747340"
+      },
+      {
+        "title": "Skill acquisition in sport: Research, theory and practice",
+        "year": 2005,
+        "authors": [],
+        "doi": "https://doi.org/10.53841/bpssepr.2005.1.2.56",
+        "source": "Sport & Exercise Psychology Review",
+        "host_organization": "British Psychological Society",
+        "landing_page": "http://dx.doi.org/10.53841/bpssepr.2005.1.2.56",
+        "openalex": "https://openalex.org/W3187910756"
+      },
+      {
+        "title": "Acquisition of cognitive skill.",
+        "year": 1982,
+        "authors": [
+          "John R. Anderson"
+        ],
+        "doi": "https://doi.org/10.1037/0033-295x.89.4.369",
+        "source": "Psychological Review",
+        "host_organization": "American Psychological Association",
+        "landing_page": "https://doi.org/10.1037/0033-295x.89.4.369",
+        "openalex": "https://openalex.org/W2044754442"
+      },
+      {
+        "title": "A THEORY OF THE ACQUISITION OF SPEED-SKILL∗",
+        "year": 1959,
+        "authors": [
+          "E. R. F. W. Crossman"
+        ],
+        "doi": "https://doi.org/10.1080/00140135908930419",
+        "source": "Ergonomics",
+        "host_organization": "Taylor & Francis",
+        "landing_page": "https://doi.org/10.1080/00140135908930419",
+        "openalex": "https://openalex.org/W2018631692"
+      },
+      {
+        "title": "Skill acquisition theory",
+        "year": 2024,
+        "authors": [
+          "Yuichi Suzuki"
+        ],
+        "doi": "https://doi.org/10.4324/9781032668475-8",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9781032668475-8",
+        "openalex": "https://openalex.org/W4390544544"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "raw": "Lave, J., & Wenger, E. (1991). Situated Learning: Legitimate Peripheral Participation.",
+    "guessed_title": "Situated Learning: Legitimate Peripheral Participation",
+    "guessed_year": 1991,
+    "first_author": "Lave",
+    "crossref": [
+      {
+        "score": 84.981895,
+        "type": "monograph",
+        "title": "Situated Learning",
+        "year": 1991,
+        "authors": [
+          "Jean Lave",
+          "Etienne Wenger"
+        ],
+        "container": null,
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1017/cbo9780511815355",
+        "URL": "https://doi.org/10.1017/cbo9780511815355",
+        "ISBN": [
+          "9780521413084",
+          "9780521423748",
+          "9780511815355"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 70.44049,
+        "type": "journal-article",
+        "title": "Situated Learning: Legitimate Peripheral Participation.",
+        "year": 1994,
+        "authors": [
+          "Maurice Bloch",
+          "Jean Lave",
+          "Etienne Wenger"
+        ],
+        "container": "Man",
+        "publisher": "JSTOR",
+        "volume": "29",
+        "issue": "2",
+        "page": "487",
+        "DOI": "10.2307/2804509",
+        "URL": "https://doi.org/10.2307/2804509",
+        "ISBN": null,
+        "ISSN": [
+          "0025-1496"
+        ]
+      },
+      {
+        "score": 65.16988,
+        "type": "journal-article",
+        "title": "Situated learning: Legitimate peripheral participation by Jean Lave &amp; Etienne Wenger",
+        "year": 1992,
+        "authors": [
+          "Don Stepich"
+        ],
+        "container": "Performance + Instruction",
+        "publisher": "Wiley",
+        "volume": "31",
+        "issue": "10",
+        "page": "41-41",
+        "DOI": "10.1002/pfi.4170311012",
+        "URL": "https://doi.org/10.1002/pfi.4170311012",
+        "ISBN": null,
+        "ISSN": [
+          "0884-1985"
+        ]
+      },
+      {
+        "score": 63.90647,
+        "type": "book-chapter",
+        "title": "Legitimate Peripheral Participation",
+        "year": 1991,
+        "authors": [],
+        "container": "Situated Learning",
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": "27-44",
+        "DOI": "10.1017/cbo9780511815355.003",
+        "URL": "https://doi.org/10.1017/cbo9780511815355.003",
+        "ISBN": [
+          "9780521413084",
+          "9780521423748",
+          "9780511815355"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 61.01064,
+        "type": "book-chapter",
+        "title": "Conclusion",
+        "year": 1991,
+        "authors": [],
+        "container": "Situated Learning",
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": "119-124",
+        "DOI": "10.1017/cbo9780511815355.007",
+        "URL": "https://doi.org/10.1017/cbo9780511815355.007",
+        "ISBN": null,
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Situated Learning: Legitimate Peripheral Participation.",
+        "year": 1994,
+        "authors": [
+          "Maurice Bloch",
+          "Jean Lave",
+          "Étienne Wenger"
+        ],
+        "doi": "https://doi.org/10.2307/2804509",
+        "source": "Man",
+        "host_organization": "Royal Anthropological Institute of Great Britain and Ireland",
+        "landing_page": "https://doi.org/10.2307/2804509",
+        "openalex": "https://openalex.org/W2116199508"
+      },
+      {
+        "title": "Situated Learning",
+        "year": 1991,
+        "authors": [
+          "Jean Lave",
+          "Étienne Wenger"
+        ],
+        "doi": "https://doi.org/10.1017/cbo9780511815355",
+        "source": "Cambridge University Press eBooks",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/cbo9780511815355",
+        "openalex": "https://openalex.org/W4245961435"
+      },
+      {
+        "title": "Situated Cognition and the Culture of Learning",
+        "year": 1989,
+        "authors": [
+          "John Seely Brown",
+          "Allan Collins",
+          "Paul Duguid"
+        ],
+        "doi": "https://doi.org/10.3102/0013189x018001032",
+        "source": "Educational Researcher",
+        "host_organization": "SAGE Publishing",
+        "landing_page": "https://doi.org/10.3102/0013189x018001032",
+        "openalex": "https://openalex.org/W2164599981"
+      },
+      {
+        "title": "Legitimate Peripheral Participation",
+        "year": 1991,
+        "authors": [
+          "Jean Lave",
+          "Étienne Wenger"
+        ],
+        "doi": "https://doi.org/10.1017/cbo9780511815355.003",
+        "source": "Cambridge University Press eBooks",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/cbo9780511815355.003",
+        "openalex": "https://openalex.org/W2784146925"
+      },
+      {
+        "title": "<i>Situated Learning: Legitimate Peripheral Participation</i>. JEAN LAVE and ETIENNE WENGER",
+        "year": 1994,
+        "authors": [
+          "Eugene Matusov",
+          "Nancy Bell",
+          "Barbara Rogoff"
+        ],
+        "doi": "https://doi.org/10.1525/ae.1994.21.4.02a00340",
+        "source": "American Ethnologist",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.1525/ae.1994.21.4.02a00340",
+        "openalex": "https://openalex.org/W2096977137"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "raw": "Kress, G., & van Leeuwen, T. (2006). Reading Images: The Grammar of Visual Design.",
+    "guessed_title": "Reading Images: The Grammar of Visual Design",
+    "guessed_year": 2006,
+    "first_author": "Kress",
+    "crossref": [
+      {
+        "score": 70.17502,
+        "type": "book",
+        "title": "Reading Images",
+        "year": 2020,
+        "authors": [
+          "Gunther Kress",
+          "Theo van Leeuwen"
+        ],
+        "container": null,
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.4324/9781003099857",
+        "URL": "https://doi.org/10.4324/9781003099857",
+        "ISBN": [
+          "9781003099857"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 67.22459,
+        "type": "book-chapter",
+        "title": "Introduction",
+        "year": 2020,
+        "authors": [
+          "Gunther Kress",
+          "Theo van Leeuwen"
+        ],
+        "container": "Reading Images",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "1-18",
+        "DOI": "10.4324/9781003099857-1",
+        "URL": "https://doi.org/10.4324/9781003099857-1",
+        "ISBN": [
+          "9781003099857"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 66.24064,
+        "type": "book-chapter",
+        "title": "Conceptual representations",
+        "year": 2020,
+        "authors": [
+          "Gunther Kress",
+          "Theo van Leeuwen"
+        ],
+        "container": "Reading Images",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "76-112",
+        "DOI": "10.4324/9781003099857-4",
+        "URL": "https://doi.org/10.4324/9781003099857-4",
+        "ISBN": [
+          "9781003099857"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 66.08413,
+        "type": "book-chapter",
+        "title": "Narrative representations",
+        "year": 2020,
+        "authors": [
+          "Gunther Kress",
+          "Theo van Leeuwen"
+        ],
+        "container": "Reading Images",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "44-75",
+        "DOI": "10.4324/9781003099857-3",
+        "URL": "https://doi.org/10.4324/9781003099857-3",
+        "ISBN": [
+          "9781003099857"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 65.38705,
+        "type": "book-chapter",
+        "title": "Materiality and meaning",
+        "year": 2020,
+        "authors": [
+          "Gunther Kress",
+          "Theo van Leeuwen"
+        ],
+        "container": "Reading Images",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "224-251",
+        "DOI": "10.4324/9781003099857-8",
+        "URL": "https://doi.org/10.4324/9781003099857-8",
+        "ISBN": [
+          "9781003099857"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Reading images: the grammar of visual design",
+        "year": 1996,
+        "authors": [],
+        "doi": "https://doi.org/10.5860/choice.34-1950",
+        "source": "Choice Reviews Online",
+        "host_organization": "Association of College and Research Libraries",
+        "landing_page": "https://doi.org/10.5860/choice.34-1950",
+        "openalex": "https://openalex.org/W1520944543"
+      },
+      {
+        "title": "READING IMAGES - THE GRAMMAR OF VISUAL DESIGN",
+        "year": 2017,
+        "authors": [
+          "Tran Thi Thuy"
+        ],
+        "doi": "https://doi.org/10.25073/2525-2445/vnufs.4217",
+        "source": "VNU Journal of Foreign Studies",
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.25073/2525-2445/vnufs.4217",
+        "openalex": "https://openalex.org/W2778852739"
+      },
+      {
+        "title": "Educating the eye? Kress and Van Leeuwen’s Reading Images: The Grammar of Visual Design (1996)",
+        "year": 1999,
+        "authors": [
+          "Charles Forceville"
+        ],
+        "doi": "https://doi.org/10.1177/096394709900800204",
+        "source": "Language and Literature International Journal of Stylistics",
+        "host_organization": "SAGE Publishing",
+        "landing_page": "https://doi.org/10.1177/096394709900800204",
+        "openalex": "https://openalex.org/W2119326435"
+      },
+      {
+        "title": "Gunther Kress and Theo van Leeuwen. <i>Reading Images: The Grammar of Visual Design</i>",
+        "year": 1996,
+        "authors": [
+          "Robert Veltman"
+        ],
+        "doi": "https://doi.org/10.1075/fol.3.2.15vel",
+        "source": "Functions of Language",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/fol.3.2.15vel",
+        "openalex": "https://openalex.org/W1988481102"
+      },
+      {
+        "title": "Gunther Kress and Théo van Leeuwen (1996). Reading Images - The Grammar of Visual Design",
+        "year": 1996,
+        "authors": [
+          "Jean-Jacques Boutaud"
+        ],
+        "doi": null,
+        "source": "Communication. Information Médias Théories",
+        "host_organization": null,
+        "landing_page": "https://www.persee.fr/doc/comin_1189-3788_1996_num_17_2_1792",
+        "openalex": "https://openalex.org/W2782068017"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "raw": "Hafner, C. A., Chik, A., & Jones, R. H. (2015). Digital literacies and language learning. Language Learning & Technology, 19(3), 1-7.",
+    "guessed_title": "Digital literacies and language learning",
+    "guessed_year": 2015,
+    "first_author": "Hafner",
+    "crossref": [
+      {
+        "score": 63.889137,
+        "type": "journal-article",
+        "title": "Guest editor commentary",
+        "year": 2015,
+        "authors": [
+          "Christoph A. Hafner",
+          "Alice Chik",
+          "Rodney H. Jones"
+        ],
+        "container": "Language Learning &amp; Technology",
+        "publisher": "National Foreign Language Resource Center",
+        "volume": "19",
+        "issue": "3",
+        "page": "1-7",
+        "DOI": "10.64152/10125/44426",
+        "URL": "https://doi.org/10.64152/10125/44426",
+        "ISBN": null,
+        "ISSN": [
+          "1094-3501"
+        ]
+      },
+      {
+        "score": 60.72857,
+        "type": "journal-article",
+        "title": "Contributing, creating, curating: Digital literacies for language learners",
+        "year": 2015,
+        "authors": [
+          "Robert Godwin-Jones"
+        ],
+        "container": "Language Learning &amp; Technology",
+        "publisher": "National Foreign Language Resource Center",
+        "volume": "19",
+        "issue": "3",
+        "page": "8-20",
+        "DOI": "10.64152/10125/44427",
+        "URL": "https://doi.org/10.64152/10125/44427",
+        "ISBN": null,
+        "ISSN": [
+          "1094-3501"
+        ]
+      },
+      {
+        "score": 52.942272,
+        "type": "book-chapter",
+        "title": "Digital literacies and language learning",
+        "year": 2022,
+        "authors": [
+          "Rodney H. Jones"
+        ],
+        "container": "Handbook of Practical Second Language Teaching and Learning",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "184-194",
+        "DOI": "10.4324/9781003106609-15",
+        "URL": "https://doi.org/10.4324/9781003106609-15",
+        "ISBN": [
+          "9781003106609"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 51.314148,
+        "type": "journal-article",
+        "title": "Call for Papers—Special Issue 19-3: Digital Literacies and Language Learning",
+        "year": 2013,
+        "authors": [
+          "Staff LLT"
+        ],
+        "container": "Language Learning &amp; Technology",
+        "publisher": "National Foreign Language Resource Center",
+        "volume": "17",
+        "issue": "3",
+        "page": "226-226",
+        "DOI": "10.64152/10125/44345",
+        "URL": "https://doi.org/10.64152/10125/44345",
+        "ISBN": null,
+        "ISSN": [
+          "1094-3501"
+        ]
+      },
+      {
+        "score": 51.241356,
+        "type": "book-chapter",
+        "title": "Digital Gameplay for Autonomous Foreign Language Learning",
+        "year": null,
+        "authors": [
+          "Alice Chik"
+        ],
+        "container": "Digital Games in Language Learning and Teaching",
+        "publisher": "Palgrave Macmillan",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1057/9781137005267.0012",
+        "URL": "https://doi.org/10.1057/9781137005267.0012",
+        "ISBN": [
+          "9781137005267"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Digital literacies and language learning",
+        "year": 2022,
+        "authors": [
+          "Rodney H. Jones"
+        ],
+        "doi": "https://doi.org/10.4324/9781003106609-15",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9781003106609-15",
+        "openalex": "https://openalex.org/W2340457622"
+      },
+      {
+        "title": "Situated Language and Learning: A Critique of Traditional Schooling",
+        "year": 2004,
+        "authors": [
+          "James Paul Gee"
+        ],
+        "doi": null,
+        "source": "Medical Entomology and Zoology",
+        "host_organization": "Japan Society of Medical Entomology and Zoology",
+        "landing_page": "http://ci.nii.ac.jp/ncid/BA69057268",
+        "openalex": "https://openalex.org/W1498025178"
+      },
+      {
+        "title": "Technology-Based Language Learning: Investigation of Digital Technology and Digital Literacy",
+        "year": 2021,
+        "authors": [
+          "Hussien Alakrash",
+          "Norizan Abdul Razak"
+        ],
+        "doi": "https://doi.org/10.3390/su132112304",
+        "source": "Sustainability",
+        "host_organization": "Multidisciplinary Digital Publishing Institute",
+        "landing_page": "https://doi.org/10.3390/su132112304",
+        "openalex": "https://openalex.org/W3214513667"
+      },
+      {
+        "title": "Exploring the Role of ChatGPT in Developing Critical Digital Literacies in Language Learning: A Qualitative Study",
+        "year": 2023,
+        "authors": [
+          "Tran Tin Nghi",
+          "Huu Phuc Tran"
+        ],
+        "doi": "https://doi.org/10.54855/paic.2341",
+        "source": "Proceedings of the AsiaCALL International Conference",
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.54855/paic.2341",
+        "openalex": "https://openalex.org/W4388848354"
+      },
+      {
+        "title": "Language and Learning in the Digital Age",
+        "year": 2011,
+        "authors": [
+          "James Paul Gee",
+          "Elisabeth Hayes"
+        ],
+        "doi": "https://doi.org/10.4324/9780203830918",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9780203830918",
+        "openalex": "https://openalex.org/W228063272"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "raw": "Poehner, M. E. (2008). Dynamic Assessment: A Vygotskian Approach to Understanding and Promoting L2 Development.",
+    "guessed_title": "Dynamic Assessment: A Vygotskian Approach to Understanding and Promoting L2 Development",
+    "guessed_year": 2008,
+    "first_author": "Poehner",
+    "crossref": [
+      {
+        "score": 46.003113,
+        "type": "book-chapter",
+        "title": "Promoting L2 Development Through Dynamic Assessment",
+        "year": 2008,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer US",
+        "volume": null,
+        "issue": null,
+        "page": "137-160",
+        "DOI": "10.1007/978-0-387-75775-9_7",
+        "URL": "https://doi.org/10.1007/978-0-387-75775-9_7",
+        "ISBN": [
+          "9780387757742",
+          "9780387757759"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      },
+      {
+        "score": 45.025944,
+        "type": "other",
+        "title": "Dynamic Assessment and L2 Development",
+        "year": 2025,
+        "authors": [
+          "Matthew E. Poehner"
+        ],
+        "container": "The Encyclopedia of Applied Linguistics",
+        "publisher": "Wiley",
+        "volume": null,
+        "issue": null,
+        "page": "1-5",
+        "DOI": "10.1002/9781405198431.wbeal20789",
+        "URL": "https://doi.org/10.1002/9781405198431.wbeal20789",
+        "ISBN": [
+          "9781405194730",
+          "9781405198431"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 44.53018,
+        "type": "book-chapter",
+        "title": "Understanding L2 Development Through Dynamic Assessment",
+        "year": 2008,
+        "authors": [],
+        "container": "Educational Linguistics",
+        "publisher": "Springer US",
+        "volume": null,
+        "issue": null,
+        "page": "113-135",
+        "DOI": "10.1007/978-0-387-75775-9_6",
+        "URL": "https://doi.org/10.1007/978-0-387-75775-9_6",
+        "ISBN": [
+          "9780387757742",
+          "9780387757759"
+        ],
+        "ISSN": [
+          "1572-0292"
+        ]
+      },
+      {
+        "score": 42.00715,
+        "type": "book-chapter",
+        "title": "Dynamic Assessment and L2 Development",
+        "year": 2014,
+        "authors": [],
+        "container": "Sociocultural Theory and the Pedagogical Imperative in L2 Education",
+        "publisher": "Routledge",
+        "volume": null,
+        "issue": null,
+        "page": "170-205",
+        "DOI": "10.4324/9780203813850-8",
+        "URL": "https://doi.org/10.4324/9780203813850-8",
+        "ISBN": [
+          "9780203813850"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 39.625103,
+        "type": "journal-article",
+        "title": "Dynamic assessment in the classroom: Vygotskian praxis for second language development",
+        "year": 2010,
+        "authors": [
+          "James P. Lantolf",
+          "Matthew E. Poehner"
+        ],
+        "container": "Language Teaching Research",
+        "publisher": "SAGE Publications",
+        "volume": "15",
+        "issue": "1",
+        "page": "11-33",
+        "DOI": "10.1177/1362168810383328",
+        "URL": "https://doi.org/10.1177/1362168810383328",
+        "ISBN": null,
+        "ISSN": [
+          "1362-1688",
+          "1477-0954"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Dynamic Assessment: A Vygotskian Approach to Understanding and Promoting L2 Development",
+        "year": 2008,
+        "authors": [
+          "Matthew E. Poehner"
+        ],
+        "doi": "https://doi.org/10.1007/978-0-387-75775-9",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=016538224&amp;sequence=000002&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+        "openalex": "https://openalex.org/W1496261480"
+      },
+      {
+        "title": "Development and Distortion of Malaysian Public- Private Partnerships: Patronage, Privatised Profits and Pitfalls DOI: 10.1111/j.1467- 8500.2009.00655.x",
+        "year": 2010,
+        "authors": [
+          "Loo‐See Beh"
+        ],
+        "doi": "https://doi.org/10.1111/j.1467-",
+        "source": "Intellectum (Universidad de La Sabana)",
+        "host_organization": "Universidad de La Sabana",
+        "landing_page": "http://civis.se/Cifras-de-la-situacion-de-los-y",
+        "openalex": "https://openalex.org/W1797402740"
+      },
+      {
+        "title": "The Routledge Handbook of Sociocultural Theory and Second Language Development",
+        "year": 2018,
+        "authors": [
+          "Lantolf, James P. 1947-",
+          "Poehner, Matthew E.",
+          "Swain, Merrill 1944-"
+        ],
+        "doi": "https://doi.org/10.4324/9781315624747",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.4324/9781315624747",
+        "openalex": "https://openalex.org/W2883859433"
+      },
+      {
+        "title": "Collaborative writing: fostering foreign language and writing conventions development",
+        "year": 2010,
+        "authors": [
+          "Idoia Elola",
+          "Ana Oskoz"
+        ],
+        "doi": "https://doi.org/10.64152/10125/44226",
+        "source": "Language learning & technology",
+        "host_organization": "University of Hawaiʻi at Mānoa",
+        "landing_page": "https://doi.org/10.64152/10125/44226",
+        "openalex": "https://openalex.org/W2156692108"
+      },
+      {
+        "title": "Enhancing L2 learners’ ZPD modification through computerized-group dynamic assessment of reading comprehension",
+        "year": 2017,
+        "authors": [
+          "Iman Bakhoda",
+          "Karim Shabani"
+        ],
+        "doi": "https://doi.org/10.1080/17501229.2017.1286350",
+        "source": "Innovation in Language Learning and Teaching",
+        "host_organization": "Taylor & Francis",
+        "landing_page": "https://doi.org/10.1080/17501229.2017.1286350",
+        "openalex": "https://openalex.org/W2587105253"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "raw": "Black, P., & Wiliam, D. (1998). Assessment and classroom learning. Assessment in Education, 5(1), 7-74.",
+    "guessed_title": "Assessment and classroom learning",
+    "guessed_year": 1998,
+    "first_author": "Black",
+    "crossref": [
+      {
+        "score": 62.64073,
+        "type": "journal-article",
+        "title": "Assessment and Classroom Learning",
+        "year": 1998,
+        "authors": [
+          "Paul Black",
+          "Dylan Wiliam"
+        ],
+        "container": "Assessment in Education: Principles, Policy &amp; Practice",
+        "publisher": "Informa UK Limited",
+        "volume": "5",
+        "issue": "1",
+        "page": "7-74",
+        "DOI": "10.1080/0969595980050102",
+        "URL": "https://doi.org/10.1080/0969595980050102",
+        "ISBN": null,
+        "ISSN": [
+          "0969-594X",
+          "1465-329X"
+        ]
+      },
+      {
+        "score": 53.958607,
+        "type": "journal-article",
+        "title": "Assessment and Classroom Learning: a response to Black &amp; Wiliam",
+        "year": 1998,
+        "authors": [
+          "E. M. Sebatane"
+        ],
+        "container": "Assessment in Education: Principles, Policy &amp; Practice",
+        "publisher": "Informa UK Limited",
+        "volume": "5",
+        "issue": "1",
+        "page": "123-130",
+        "DOI": "10.1080/0969595980050108",
+        "URL": "https://doi.org/10.1080/0969595980050108",
+        "ISBN": null,
+        "ISSN": [
+          "0969-594X",
+          "1465-329X"
+        ]
+      },
+      {
+        "score": 53.29497,
+        "type": "book-chapter",
+        "title": "Assessment for Learning in the Classroom",
+        "year": 2012,
+        "authors": [
+          "Paul Black",
+          "Dylan Wiliam"
+        ],
+        "container": "Assessment and Learning",
+        "publisher": "SAGE Publications Ltd",
+        "volume": null,
+        "issue": null,
+        "page": "11-32",
+        "DOI": "10.4135/9781446250808.n2",
+        "URL": "https://doi.org/10.4135/9781446250808.n2",
+        "ISBN": [
+          "9780857023834",
+          "9781446250808"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 51.94489,
+        "type": "journal-article",
+        "title": "Classroom assessment, pedagogy and learning – twenty years after Black and Wiliam 1998",
+        "year": 2018,
+        "authors": [
+          "Therese N. Hopfenbeck"
+        ],
+        "container": "Assessment in Education: Principles, Policy &amp; Practice",
+        "publisher": "Informa UK Limited",
+        "volume": "25",
+        "issue": "6",
+        "page": "545-550",
+        "DOI": "10.1080/0969594x.2018.1553695",
+        "URL": "https://doi.org/10.1080/0969594x.2018.1553695",
+        "ISBN": null,
+        "ISSN": [
+          "0969-594X",
+          "1465-329X"
+        ]
+      },
+      {
+        "score": 46.560394,
+        "type": "journal-article",
+        "title": "Classroom assessment and pedagogy",
+        "year": 2018,
+        "authors": [
+          "Paul Black",
+          "Dylan Wiliam"
+        ],
+        "container": "Assessment in Education: Principles, Policy &amp; Practice",
+        "publisher": "Informa UK Limited",
+        "volume": "25",
+        "issue": "6",
+        "page": "551-575",
+        "DOI": "10.1080/0969594x.2018.1441807",
+        "URL": "https://doi.org/10.1080/0969594x.2018.1441807",
+        "ISBN": null,
+        "ISSN": [
+          "0969-594X",
+          "1465-329X"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Assessment and Classroom Learning",
+        "year": 1998,
+        "authors": [
+          "Paul Black",
+          "Dylan Wiliam"
+        ],
+        "doi": "https://doi.org/10.1080/0969595980050102",
+        "source": "Assessment in Education Principles Policy and Practice",
+        "host_organization": "Routledge",
+        "landing_page": "https://doi.org/10.1080/0969595980050102",
+        "openalex": "https://openalex.org/W1967555382"
+      },
+      {
+        "title": "Concept map assessment of classroom learning: Reliability, validity, and logistical practicality",
+        "year": 1999,
+        "authors": [
+          "John R. McClure",
+          "Brian Sonak",
+          "Hoi K. Suen"
+        ],
+        "doi": "https://doi.org/10.1002/(sici)1098-2736(199904)36:4<475::aid-tea5>3.0.co;2-o",
+        "source": "Journal of Research in Science Teaching",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.1002/(sici)1098-2736(199904)36:4<475::aid-tea5>3.0.co;2-o",
+        "openalex": "https://openalex.org/W2101814172"
+      },
+      {
+        "title": "Assessment and Classroom Learning: a deductive approach",
+        "year": 1998,
+        "authors": [
+          "John Hattie",
+          "Richard M. Jaeger"
+        ],
+        "doi": "https://doi.org/10.1080/0969595980050107",
+        "source": "Assessment in Education Principles Policy and Practice",
+        "host_organization": "Routledge",
+        "landing_page": "https://doi.org/10.1080/0969595980050107",
+        "openalex": "https://openalex.org/W2090327059"
+      },
+      {
+        "title": "Assessment and Classroom Learning: a role for summative assessment?",
+        "year": 1998,
+        "authors": [
+          "John Biggs"
+        ],
+        "doi": "https://doi.org/10.1080/0969595980050106",
+        "source": "Assessment in Education Principles Policy and Practice",
+        "host_organization": "Routledge",
+        "landing_page": "https://doi.org/10.1080/0969595980050106",
+        "openalex": "https://openalex.org/W2124097097"
+      },
+      {
+        "title": "Assessment as Learning: Using Classroom Assessment to Maximize Student Learning",
+        "year": 2003,
+        "authors": [
+          "Lorna Earl"
+        ],
+        "doi": null,
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=010257733&sequence=000003&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+        "openalex": "https://openalex.org/W1553994850"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "raw": "Chapelle, C. A. (2001). Computer Applications in Second Language Acquisition: Foundations for Teaching, Testing and Research.",
+    "guessed_title": "Computer Applications in Second Language Acquisition: Foundations for Teaching, Testing and Research",
+    "guessed_year": 2001,
+    "first_author": "Chapelle",
+    "crossref": [
+      {
+        "score": 57.411617,
+        "type": "journal-article",
+        "title": "Review of Chapelle, Carol A. (2001) <i>Computer Applications in Second Language Acquisition. Foundations for Teaching, Testing and Research</i>",
+        "year": 2003,
+        "authors": [
+          "Colette Mrowa-Hopkins"
+        ],
+        "container": "Australian Review of Applied Linguistics",
+        "publisher": "John Benjamins Publishing Company",
+        "volume": "26",
+        "issue": "1",
+        "page": "95-98",
+        "DOI": "10.1075/aral.26.1.09mro",
+        "URL": "https://doi.org/10.1075/aral.26.1.09mro",
+        "ISBN": null,
+        "ISSN": [
+          "0155-0640",
+          "1833-7139"
+        ]
+      },
+      {
+        "score": 55.354267,
+        "type": "monograph",
+        "title": "Computer Applications in Second Language Acquisition",
+        "year": 2001,
+        "authors": [
+          "Carol A. Chapelle"
+        ],
+        "container": null,
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "DOI": "10.1017/cbo9781139524681",
+        "URL": "https://doi.org/10.1017/cbo9781139524681",
+        "ISBN": [
+          "9780521626460",
+          "9780521626378",
+          "9781139524681"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 50.261745,
+        "type": "journal-article",
+        "title": "Computer Applications in Second Language Acquisition: Foundations for teaching, testing, and research",
+        "year": 2003,
+        "authors": [
+          "T. Warren"
+        ],
+        "container": "ELT Journal",
+        "publisher": "Oxford University Press (OUP)",
+        "volume": "57",
+        "issue": "1",
+        "page": "82-85",
+        "DOI": "10.1093/elt/57.1.82",
+        "URL": "https://doi.org/10.1093/elt/57.1.82",
+        "ISBN": null,
+        "ISSN": [
+          "0951-0893",
+          "1477-4526"
+        ]
+      },
+      {
+        "score": 49.29424,
+        "type": "book-chapter",
+        "title": "Computer-assisted language testing",
+        "year": 2001,
+        "authors": [],
+        "container": "Computer Applications in Second Language Acquisition",
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": "95-131",
+        "DOI": "10.1017/cbo9781139524681.005",
+        "URL": "https://doi.org/10.1017/cbo9781139524681.005",
+        "ISBN": [
+          "9780521626460",
+          "9780521626378",
+          "9781139524681"
+        ],
+        "ISSN": null
+      },
+      {
+        "score": 47.386887,
+        "type": "book-chapter",
+        "title": "Historical foundations of CASLA",
+        "year": 2001,
+        "authors": [],
+        "container": "Computer Applications in Second Language Acquisition",
+        "publisher": "Cambridge University Press",
+        "volume": null,
+        "issue": null,
+        "page": "1-26",
+        "DOI": "10.1017/cbo9781139524681.002",
+        "URL": "https://doi.org/10.1017/cbo9781139524681.002",
+        "ISBN": [
+          "9780521626460",
+          "9780521626378",
+          "9781139524681"
+        ],
+        "ISSN": null
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Computer applications in second language acquisition : foundations for teaching, testing and research",
+        "year": 2001,
+        "authors": [
+          "Carol A. Chapelle"
+        ],
+        "doi": "https://doi.org/10.1017/cbo9781139524681",
+        "source": null,
+        "host_organization": null,
+        "landing_page": "https://doi.org/10.1017/CBO9781139524681",
+        "openalex": "https://openalex.org/W610215028"
+      },
+      {
+        "title": "Computer Applications in Second Language Acquisition: Foundations for teaching, testing, and research",
+        "year": 2003,
+        "authors": [
+          "Tessa Warren"
+        ],
+        "doi": "https://doi.org/10.1093/elt/57.1.82",
+        "source": "ELT Journal",
+        "host_organization": "Oxford University Press",
+        "landing_page": "https://doi.org/10.1093/elt/57.1.82",
+        "openalex": "https://openalex.org/W2059279787"
+      },
+      {
+        "title": "Review of Chapelle, Carol A. (2001) <i>Computer Applications in Second Language Acquisition. Foundations for Teaching, Testing and Research</i>",
+        "year": 2003,
+        "authors": [
+          "Colette Mrowa‐Hopkins"
+        ],
+        "doi": "https://doi.org/10.1075/aral.26.1.09mro",
+        "source": "Australian Review of Applied Linguistics",
+        "host_organization": "John Benjamins Publishing Company",
+        "landing_page": "https://doi.org/10.1075/aral.26.1.09mro",
+        "openalex": "https://openalex.org/W2528982791"
+      },
+      {
+        "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING",
+        "year": 2002,
+        "authors": [
+          "Nick C. Ellis"
+        ],
+        "doi": "https://doi.org/10.1017/s0272263102002024",
+        "source": "Studies in Second Language Acquisition",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0272263102002024",
+        "openalex": "https://openalex.org/W2120409145"
+      },
+      {
+        "title": "The qualitative content analysis process",
+        "year": 2008,
+        "authors": [
+          "Satu Elo",
+          "Helvi Kyngäs"
+        ],
+        "doi": "https://doi.org/10.1111/j.1365-2648.2007.04569.x",
+        "source": "Journal of Advanced Nursing",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.1111/j.1365-2648.2007.04569.x",
+        "openalex": "https://openalex.org/W2067404301"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "raw": "Larsen-Freeman, D., & Cameron, L. (2008). Complex Systems and Applied Linguistics.",
+    "guessed_title": "Complex Systems and Applied Linguistics",
+    "guessed_year": 2008,
+    "first_author": "Larsen-Freeman",
+    "crossref": [
+      {
+        "score": 53.59378,
+        "type": "journal-article",
+        "title": "Complex Systems and Applied Linguistics by Diane Larsen-Freeman and Lynne Cameron. Oxford: Oxford University Press, 2008, 287 pp.",
+        "year": 2008,
+        "authors": [
+          "Brian Ellis"
+        ],
+        "container": "Issues in Applied Linguistics",
+        "publisher": "California Digital Library (CDL)",
+        "volume": "16",
+        "issue": "2",
+        "page": null,
+        "DOI": "10.5070/l4162005101",
+        "URL": "https://doi.org/10.5070/l4162005101",
+        "ISBN": null,
+        "ISSN": [
+          "2379-4542"
+        ]
+      },
+      {
+        "score": 50.80762,
+        "type": "journal-article",
+        "title": "Complex Systems and Applied Linguistics",
+        "year": 2007,
+        "authors": [
+          "Lynne Cameron",
+          "Diane Larsen-Freeman "
+        ],
+        "container": "International Journal of Applied Linguistics",
+        "publisher": "Wiley",
+        "volume": "17",
+        "issue": "2",
+        "page": "226-240",
+        "DOI": "10.1111/j.1473-4192.2007.00148.x",
+        "URL": "https://doi.org/10.1111/j.1473-4192.2007.00148.x",
+        "ISBN": null,
+        "ISSN": [
+          "0802-6106",
+          "1473-4192"
+        ]
+      },
+      {
+        "score": 47.124447,
+        "type": "journal-article",
+        "title": "<i>Complex Systems and Applied Linguistics</i> by LARSEN–FREEMAN DIANE, &amp; LYNNE CAMERON",
+        "year": 2008,
+        "authors": [
+          "KEES DE BOT"
+        ],
+        "container": "The Modern Language Journal",
+        "publisher": "Wiley",
+        "volume": "92",
+        "issue": "4",
+        "page": "644-645",
+        "DOI": "10.1111/j.1540-4781.2008.00793_5.x",
+        "URL": "https://doi.org/10.1111/j.1540-4781.2008.00793_5.x",
+        "ISBN": null,
+        "ISSN": [
+          "0026-7902",
+          "1540-4781"
+        ]
+      },
+      {
+        "score": 46.327217,
+        "type": "journal-article",
+        "title": "Complex systems and applied linguistics",
+        "year": 2009,
+        "authors": [
+          "Albert Weideman"
+        ],
+        "container": "Southern African Linguistics and Applied Language Studies",
+        "publisher": "Informa UK Limited",
+        "volume": "27",
+        "issue": "2",
+        "page": "229-233",
+        "DOI": "10.2989/salals.2009.27.2.9.872",
+        "URL": "https://doi.org/10.2989/salals.2009.27.2.9.872",
+        "ISBN": null,
+        "ISSN": [
+          "1607-3614",
+          "1727-9461"
+        ]
+      },
+      {
+        "score": 43.25812,
+        "type": "journal-article",
+        "title": "Book Review: Complex Systems and Applied Linguistics. By Diane Larsen-Freeman &amp; Lynne Cameron. Oxford, UK: Oxford University Press, 2008. xi + 287. ISBN 978-0-19-442244-4",
+        "year": 2011,
+        "authors": [
+          "William A. Kretzschmar"
+        ],
+        "container": "Journal of English Linguistics",
+        "publisher": "SAGE Publications",
+        "volume": "39",
+        "issue": "1",
+        "page": "89-95",
+        "DOI": "10.1177/0075424210366194",
+        "URL": "https://doi.org/10.1177/0075424210366194",
+        "ISBN": null,
+        "ISSN": [
+          "0075-4242",
+          "1552-5457"
+        ]
+      }
+    ],
+    "openalex": [
+      {
+        "title": "Complex Systems and Applied Linguistics",
+        "year": 2007,
+        "authors": [
+          "Lynne Cameron",
+          "Diane Larsen‐Freeman"
+        ],
+        "doi": "https://doi.org/10.1111/j.1473-4192.2007.00148.x",
+        "source": "International Journal of Applied Linguistics",
+        "host_organization": "Wiley",
+        "landing_page": "https://doi.org/10.1111/j.1473-4192.2007.00148.x",
+        "openalex": "https://openalex.org/W1971196056"
+      },
+      {
+        "title": "Complex systems and applied linguistics",
+        "year": 2009,
+        "authors": [
+          "Albert Weideman"
+        ],
+        "doi": "https://doi.org/10.2989/salals.2009.27.2.9.872",
+        "source": "Southern African Linguistics and Applied Language Studies",
+        "host_organization": "Taylor & Francis",
+        "landing_page": "https://doi.org/10.2989/salals.2009.27.2.9.872",
+        "openalex": "https://openalex.org/W1980262590"
+      },
+      {
+        "title": "Complex Systems and Applied Linguistics",
+        "year": 2009,
+        "authors": [
+          "Arieh Sherris"
+        ],
+        "doi": "https://doi.org/10.7916/d8pn9j7z",
+        "source": "DOAJ (DOAJ: Directory of Open Access Journals)",
+        "host_organization": null,
+        "landing_page": "https://doaj.org/article/9e342e42566142f4b4c833c10423cd39",
+        "openalex": "https://openalex.org/W1480392814"
+      },
+      {
+        "title": "Complex, dynamic systems: A new transdisciplinary theme for applied linguistics?",
+        "year": 2011,
+        "authors": [
+          "Diane Larsen‐Freeman"
+        ],
+        "doi": "https://doi.org/10.1017/s0261444811000061",
+        "source": "Language Teaching",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0261444811000061",
+        "openalex": "https://openalex.org/W2134745613"
+      },
+      {
+        "title": "Identity and a Model of Investment in Applied Linguistics",
+        "year": 2015,
+        "authors": [
+          "Ron Darvin",
+          "Bonny Norton"
+        ],
+        "doi": "https://doi.org/10.1017/s0267190514000191",
+        "source": "Annual Review of Applied Linguistics",
+        "host_organization": "Cambridge University Press",
+        "landing_page": "https://doi.org/10.1017/s0267190514000191",
+        "openalex": "https://openalex.org/W1995814878"
+      }
+    ]
+  }
+]
